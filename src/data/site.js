@@ -29,20 +29,21 @@ export const site = {
 
   news: {
     title: 'News',
-    // Write links inline as [label](./phi.html#v0-1-0) or [label](https://...).
-    // Release anchors are the version with dots replaced by hyphens (v0.1.0 → #v0-1-0).
+    // Write links inline as [label](./releases.html?project=phi#v0-1-0) or [label](https://...).
+    // Release notes live at releases.html?project=<slug>; anchors are the version with
+    // dots replaced by hyphens (v0.1.0 → #v0-1-0).
     items: [
       {
         date: 'Mar 2026',
-        text: 'Phi v0.1.0 is out: a programming language built around mutable value semantics. Read the [release notes](./phi.html#v0-1-0) for details.',
+        text: 'Phi v0.1.0 is out: a programming language built around mutable value semantics. Read the [release notes](./releases.html?project=phi#v0-1-0) for details.',
       },
       {
         date: 'Feb 2026',
-        text: 'Released NanoJAX v0.1.0, a lightweight autodiff library with tensors, neural networks, and optimizers. See the [release notes](./nanojax.html#v0-1-0).',
+        text: 'Released NanoJAX v0.1.0, a lightweight autodiff library with tensors, neural networks, and optimizers. See the [release notes](./releases.html?project=nanojax#v0-1-0).',
       },
       {
         date: 'Jan 2026',
-        text: 'Released Placard v0.1.0, an open-source art museum trading card game. Read about it in the [release notes](./placard.html#v0-1-0).',
+        text: 'Released Placard v0.1.0, an open-source art museum trading card game. Read about it in the [release notes](./releases.html?project=placard#v0-1-0).',
       },
     ],
   },
