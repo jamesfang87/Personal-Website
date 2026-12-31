@@ -54,19 +54,25 @@ export const site = {
     title: 'Projects',
     items: [
       {
+        slug: 'phi',
         name: 'Phi',
+        title: 'Phi: A Programming Language Built Around Mutable Value Semantics',
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, built around mutable value semantics.',
       },
       {
+        slug: 'nanojax',
         name: 'NanoJAX',
+        title: 'NanoJAX: A Lightweight Autodiff Library',
         repo: 'https://github.com/jamesfang87/NanoJAX',
         description:
           'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
       },
       {
+        slug: 'placard',
         name: 'Placard',
+        title: 'Placard: An Open-Source Art Museum Trading Card Game',
         repo: 'https://github.com/jamesfang87/placard',
         description:
           'Placard is an open-source art museum trading card game. You can photograph works in the room to mint Field Capture cards, open daily Archive packs, complete themed collections, and trade with friends.',

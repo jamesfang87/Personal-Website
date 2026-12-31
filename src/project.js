@@ -1,0 +1,74 @@
+import './styles.css';
+
+import { site } from './data/site.js';
+import { escapeHtml as esc } from './lib/utils.js';
+import { icons } from './icons.js';
+
+function renderHeader() {
+  const { socials, name } = site;
+  return `
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-title" href="./index.html">← ${esc(name)}</a>
+        <nav class="socials" aria-label="Social links">
+          <a href="${esc(socials.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">${icons.github}</a>
+          <a href="${esc(socials.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">${icons.linkedin}</a>
+        </nav>
+      </div>
+    </header>
+  `;
+}
+
+function highlightName(description, name) {
+  const safeDesc = esc(description);
+  const safeName = esc(name);
+  const index = safeDesc.indexOf(safeName);
+  if (index === -1) return safeDesc;
+  return `${safeDesc.slice(0, index)}<strong>${safeName}</strong>${safeDesc.slice(index + safeName.length)}`;
+}
+
+function renderProject(project) {
+  return `
+    ${renderHeader()}
+    <main id="main">
+      <section class="paper-hero">
+        <div class="container paper-container">
+          <h1 class="paper-title">${esc(project.title)}</h1>
+          <p class="paper-authors">${esc(site.name)}</p>
+          <p class="paper-affiliation">The University of Texas at Austin</p>
+          <div class="paper-actions">
+            <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <p class="paper-lead">${highlightName(project.description, project.name)}</p>
+          <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
+        </div>
+      </section>
+    </main>
+  `;
+}
+
+function init() {
+  const app = document.getElementById('app');
+  const slug = document.body.dataset.project;
+  const project = site.projects.items.find((item) => item.slug === slug);
+
+  if (!project) {
+    app.innerHTML = `
+      ${renderHeader()}
+      <main id="main">
+        <section class="paper-hero">
+          <div class="container paper-container">
+            <h1 class="paper-title">Project not found</h1>
+            <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
+          </div>
+        </section>
+      </main>
+    `;
+    return;
+  }
+
+  document.title = `${project.name} — ${site.name}`;
+  app.innerHTML = renderProject(project);
+}
+
+init();

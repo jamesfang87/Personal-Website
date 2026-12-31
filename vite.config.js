@@ -9,5 +9,13 @@ export default defineConfig({
   build: {
     target: 'es2020',
     chunkSizeWarningLimit: 900,
+    rollupOptions: {
+      input: {
+        index: new URL('./index.html', import.meta.url).pathname,
+        phi: new URL('./phi.html', import.meta.url).pathname,
+        nanojax: new URL('./nanojax.html', import.meta.url).pathname,
+        placard: new URL('./placard.html', import.meta.url).pathname,
+      },
+    },
   },
 });
