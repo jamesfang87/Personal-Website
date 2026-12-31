@@ -363,14 +363,15 @@ img {
 }
 
 .paper-hero .container {
-  max-width: calc(1180px + var(--pad) * 2);
+  max-width: calc(1080px + var(--pad) * 2);
 }
 
 .paper-grid {
   display: grid;
-  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 380px) minmax(0, 560px);
+  justify-content: center;
   align-items: center;
-  gap: clamp(28px, 4vw, 52px);
+  gap: clamp(32px, 4vw, 64px);
 }
 
 .paper-visual {
@@ -452,7 +453,7 @@ img {
 
 .paper-lead {
   margin: 0;
-  max-width: 58ch;
+  max-width: 50ch;
   font-size: clamp(1.02rem, 1.4vw, 1.18rem);
   font-weight: 400;
   line-height: 1.68;
@@ -530,7 +531,7 @@ img {
   --s: 1;
   position: absolute;
   left: 50%;
-  bottom: 12%;
+  bottom: 30%;
   width: 23%;
   aspect-ratio: 0.71;
   margin: 0;
