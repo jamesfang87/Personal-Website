@@ -13,6 +13,7 @@ export const site = {
   socials: {
     github: 'https://github.com/jamesfang87',
     linkedin: 'https://www.linkedin.com/in/james-fang-aa31b2285/',
+    email: 'mailto:hfang@cs.utexas.edu',
   },
 
   hero: {
@@ -29,9 +30,9 @@ export const site = {
   news: {
     title: 'News',
     items: [
-      { date: '2026', text: 'Released Placard, an open-source art museum trading card game.' },
-      { date: '2026', text: 'Released NanoJAX, a lightweight autodiff library with tensors, neural networks, and optimizers.' },
-      { date: '2026', text: 'Released Phi, a programming language built around mutable value semantics.' },
+      { date: 'Jan 2026', text: 'Released Placard, an open-source art museum trading card game.' },
+      { date: 'Feb 2026', text: 'Released NanoJAX, a lightweight autodiff library with tensors, neural networks, and optimizers.' },
+      { date: 'Mar 2026', text: 'Released Phi, a programming language built around mutable value semantics.' },
     ],
   },
 

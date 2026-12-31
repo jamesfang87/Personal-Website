@@ -13,6 +13,7 @@ function renderHeader() {
         <nav class="socials" aria-label="Social links">
           <a href="${esc(socials.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">${icons.github}</a>
           <a href="${esc(socials.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">${icons.linkedin}</a>
+          <a href="${esc(socials.email)}" aria-label="Email" title="Email">${icons.mail}</a>
         </nav>
       </div>
     </header>

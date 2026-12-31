@@ -228,7 +228,7 @@ img {
 
 .news-item {
   display: grid;
-  grid-template-columns: 52px minmax(0, 1fr);
+  grid-template-columns: 72px minmax(0, 1fr);
   gap: 14px;
   align-items: baseline;
 }
@@ -236,6 +236,7 @@ img {
 .news-date {
   font-size: 0.86rem;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
   color: var(--ink-muted);
 }
 
@@ -690,7 +691,7 @@ img {
   }
 
   .news-item {
-    grid-template-columns: 44px minmax(0, 1fr);
+    grid-template-columns: 64px minmax(0, 1fr);
     gap: 10px;
   }
 
