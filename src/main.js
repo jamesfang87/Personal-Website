@@ -30,7 +30,9 @@ function renderHero() {
     <section class="hero" id="about" aria-labelledby="hero-name">
       <div class="container hero-inner">
         <div class="hero-photo">
+          <img class="hero-photo-bg" src="${esc(hero.photo)}" alt="" aria-hidden="true" data-photo />
           <img
+            class="hero-photo-img"
             src="${esc(hero.photo)}"
             alt="${esc(hero.photoAlt)}"
             width="400"
@@ -166,8 +168,7 @@ function init() {
   document.body.classList.add('is-ready');
 
   // Fall back to the placeholder portrait until a real photo is uploaded.
-  const photo = app.querySelector('[data-photo]');
-  if (photo) {
+  for (const photo of app.querySelectorAll('[data-photo]')) {
     photo.addEventListener('error', () => {
       if (photo.getAttribute('src') !== site.hero.photoFallback) {
         photo.src = site.hero.photoFallback;
