@@ -84,7 +84,7 @@ export const site = {
       {
         slug: 'phi',
         name: 'Phi',
-        title: 'Phi: A Programming Language Built Around Mutable Value Semantics',
+        title: 'Phi Programming Language',
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
         centered: true,
         image: './projects/phi.png',
@@ -106,13 +106,13 @@ export const site = {
       {
         slug: 'nanojax',
         name: 'NanoJAX',
-        title: 'NanoJAX: A Lightweight Autodiff Library',
+        title: 'NanoJAX: A Tensor & ML Library',
         repo: 'https://github.com/jamesfang87/NanoJAX',
         centered: true,
         image: './projects/nanojax.svg',
         imageAlt: 'VGG-16 style convolutional neural network architecture diagram',
         description:
-          'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
+          'NanoJAX is a lightweight tensor & machine learning library. It includes various tensor operations, neural network layers, optimizers, and dataset loaders.',
         releases: [
           {
             version: 'v0.1.0',
