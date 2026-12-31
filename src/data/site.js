@@ -88,7 +88,7 @@ export const site = {
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
         centered: true,
         image: './projects/phi.png',
-        imageAlt: 'Editorial black-and-white collage of Phi math and algorithm programs surrounding a large italic LaTeX phi glyph filled with white code',
+        imageAlt: 'Black-and-white editorial collage of rotated Phi math and algorithm programs surrounding an italic LaTeX phi glyph filled with white code',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety through mutable value semantics.',
         releases: [
