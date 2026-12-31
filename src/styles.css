@@ -429,7 +429,7 @@ body[data-project="placard"] .site-header .container {
   display: grid;
   grid-template-columns: minmax(0, 400px) minmax(0, 480px);
   justify-content: space-between;
-  align-items: center;
+  align-items: start;
   gap: 56px;
 }
 
