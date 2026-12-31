@@ -88,6 +88,23 @@ function renderResearch() {
   `;
 }
 
+function renderThumb(item) {
+  if (item.artworks?.length) {
+    const cards = item.artworks
+      .map(
+        (art, i) => `
+              <figure class="placard-card placard-card--${i + 1}">
+                <div class="placard-frame placard-frame--${esc(art.frame)}">
+                  <img src="${esc(art.src)}" alt="" loading="lazy" decoding="async" />
+                </div>
+              </figure>`,
+      )
+      .join('');
+    return `<span class="project-thumb project-thumb--placard" aria-hidden="true">${cards}</span>`;
+  }
+  return `<img src="${esc(item.image)}" alt="" loading="lazy" decoding="async" />`;
+}
+
 function renderProjects() {
   const { projects } = site;
   return `
@@ -99,13 +116,17 @@ function renderProjects() {
             .map(
               (item) => `
             <article class="project-item">
-              <h3 class="project-name"><a href="./${esc(item.slug)}.html">${esc(item.name)}</a></h3>
-              <p class="project-desc">${esc(item.description)}</p>
-              <div class="project-links">
-                <a class="project-link" href="./${esc(item.slug)}.html">Project page${icons.arrowUpRight}</a>
-                <a class="project-link" href="${esc(item.repo)}" target="_blank" rel="noopener noreferrer">
-                  <span>GitHub</span>${icons.arrowUpRight}
-                </a>
+              <a class="project-thumb" href="./${esc(item.slug)}.html" tabindex="-1" aria-hidden="true">
+                ${renderThumb(item)}
+              </a>
+              <div class="project-body">
+                <h3 class="project-name"><a href="./${esc(item.slug)}.html">${esc(item.title)}</a></h3>
+                <p class="project-desc">${esc(item.description)}</p>
+                <p class="project-meta">
+                  <span class="project-venue">${esc(item.meta)}</span>
+                  <a class="project-link" href="./${esc(item.slug)}.html">[project page]</a>
+                  <a class="project-link" href="${esc(item.repo)}" target="_blank" rel="noopener noreferrer">[code]</a>
+                </p>
               </div>
             </article>`,
             )
