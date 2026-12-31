@@ -403,18 +403,18 @@ img {
 }
 
 .paper-hero--split .container {
-  max-width: calc(806px + var(--pad) * 2);
+  max-width: calc(1100px + var(--pad) * 2);
 }
 
 .paper-hero--split ~ .paper-releases .container {
-  max-width: calc(806px + var(--pad) * 2);
+  max-width: calc(1100px + var(--pad) * 2);
 }
 
 .paper-hero--split .paper-title {
   width: 100%;
   max-width: none;
-  font-size: clamp(1.65rem, 3vw, 2.15rem);
-  line-height: 1.16;
+  font-size: clamp(1.75rem, 3.3vw, 2.45rem);
+  line-height: 1.15;
   text-wrap: wrap;
 }
 
@@ -426,7 +426,7 @@ img {
 
 .paper-grid {
   display: grid;
-  grid-template-columns: minmax(0, 420px) minmax(0, 330px);
+  grid-template-columns: minmax(0, 420px) minmax(0, 360px);
   align-items: center;
   gap: clamp(28px, 4.5vw, 56px);
 }
