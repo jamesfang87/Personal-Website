@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Serif font options — Hongbo Fang</title>
+    <title>Sans-serif font options — Hongbo Fang</title>
     <meta name="theme-color" content="#ffffff" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=EB+Garamond:wght@400;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Libre+Baskerville:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,500&family=Lora:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Playfair+Display:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Spectral:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Manrope:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&family=Figtree:wght@400;500;700&family=Outfit:wght@400;500;600&family=Sora:wght@400;500;600&family=Work+Sans:wght@400;500;600&family=Public+Sans:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap"
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -98,16 +98,15 @@
       }
 
       .sample {
-        font-family: var(--serif);
-        font-optical-sizing: auto;
+        font-family: var(--sans);
       }
 
       .sample-name {
         margin: 0 0 10px;
         font-size: clamp(2.3rem, 4.6vw, 3.2rem);
-        font-weight: var(--name-weight, 500);
+        font-weight: var(--name-weight);
         line-height: 1.05;
-        letter-spacing: -0.01em;
+        letter-spacing: -0.03em;
       }
 
       .sample-desc {
@@ -115,14 +114,16 @@
         max-width: 62ch;
         font-size: 1.04rem;
         line-height: 1.7;
+        letter-spacing: -0.005em;
         color: var(--soft);
       }
 
       .sample-section-title {
         margin: 0 0 10px;
         font-size: 1.55rem;
-        font-weight: var(--name-weight, 500);
+        font-weight: var(--name-weight);
         line-height: 1.15;
+        letter-spacing: -0.02em;
       }
 
       .sample-row {
@@ -145,16 +146,16 @@
         align-items: start;
       }
 
-      .option-1 { --serif: 'Literata', Georgia, serif; --name-weight: 500; }
-      .option-2 { --serif: 'Newsreader', Georgia, serif; --name-weight: 500; }
-      .option-3 { --serif: 'Source Serif 4', Georgia, serif; --name-weight: 600; }
-      .option-4 { --serif: 'Lora', Georgia, serif; --name-weight: 500; }
-      .option-5 { --serif: 'Crimson Pro', Georgia, serif; --name-weight: 600; }
-      .option-6 { --serif: 'Spectral', Georgia, serif; --name-weight: 500; }
-      .option-7 { --serif: 'Libre Baskerville', Georgia, serif; --name-weight: 700; }
-      .option-8 { --serif: 'Fraunces', Georgia, serif; --name-weight: 500; }
-      .option-9 { --serif: 'Playfair Display', Georgia, serif; --name-weight: 500; }
-      .option-10 { --serif: 'EB Garamond', Georgia, serif; --name-weight: 600; }
+      .option-1 { --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 700; }
+      .option-2 { --sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 700; }
+      .option-3 { --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 700; }
+      .option-4 { --sans: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 700; }
+      .option-5 { --sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 600; }
+      .option-6 { --sans: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 600; }
+      .option-7 { --sans: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 600; }
+      .option-8 { --sans: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 700; }
+      .option-9 { --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 600; }
+      .option-10 { --sans: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; --name-weight: 600; }
 
       @media (max-width: 640px) {
         .sample-grid {
@@ -171,18 +172,18 @@
   <body>
     <main class="wrap">
       <div class="intro">
-        <h1>Pick a serif for the homepage</h1>
+        <h1>Pick a sans-serif for the homepage</h1>
         <p>
           Each option below renders the same homepage content — your name, description, a section heading, and a
-          news item — in a different serif family. Tell me the number (or name) you like best and I'll apply it.
+          news item — in a different sans-serif family. Tell me the number (or name) you like best and I'll apply it.
         </p>
         <p><a href="./index.html">← Back to current site</a></p>
       </div>
 
       <section class="option option-1">
         <div class="option-label">
-          <span class="option-name">1 — Literata</span>
-          <span class="option-note">Warm, modern book serif; very readable at text sizes</span>
+          <span class="option-name">1 — DM Sans</span>
+          <span class="option-note">Geometric sans with friendly, clean letterforms</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -208,11 +209,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-2">
         <div class="option-label">
-          <span class="option-name">2 — Newsreader</span>
-          <span class="option-note">Crisp editorial serif with optical sizing; refined and contemporary</span>
+          <span class="option-name">2 — Manrope</span>
+          <span class="option-note">Crisp semi-geometric sans; modern and compact</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -238,11 +238,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-3">
         <div class="option-label">
-          <span class="option-name">3 — Source Serif 4</span>
-          <span class="option-note">Adobe's modern academic serif; clean, sturdy, and understated</span>
+          <span class="option-name">3 — Plus Jakarta Sans</span>
+          <span class="option-note">Polished contemporary sans; confident and refined</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -268,11 +267,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-4">
         <div class="option-label">
-          <span class="option-name">4 — Lora</span>
-          <span class="option-note">Contemporary serif with soft brushed curves; friendly and clean</span>
+          <span class="option-name">4 — Figtree</span>
+          <span class="option-note">Friendly geometric sans; light and approachable</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -298,11 +296,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-5">
         <div class="option-label">
-          <span class="option-name">5 — Crimson Pro</span>
-          <span class="option-note">Classic bookish serif; traditional academic feel</span>
+          <span class="option-name">5 — Outfit</span>
+          <span class="option-note">Clean geometric display sans; sleek and minimal</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -328,11 +325,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-6">
         <div class="option-label">
-          <span class="option-name">6 — Spectral</span>
-          <span class="option-note">Elegant, airy serif designed for screens; editorial and calm</span>
+          <span class="option-name">6 — Sora</span>
+          <span class="option-note">Techy geometric sans designed for digital interfaces</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -358,11 +354,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-7">
         <div class="option-label">
-          <span class="option-name">7 — Libre Baskerville</span>
-          <span class="option-note">Traditional Baskerville; formal and scholarly</span>
+          <span class="option-name">7 — Work Sans</span>
+          <span class="option-note">Neutral grotesque sans; understated and versatile</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -388,11 +383,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-8">
         <div class="option-label">
-          <span class="option-name">8 — Fraunces</span>
-          <span class="option-note">Characterful modern display serif with soft, quirky curves</span>
+          <span class="option-name">8 — Public Sans</span>
+          <span class="option-note">Straightforward neutral sans from the U.S. Web Design System</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -418,11 +412,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-9">
         <div class="option-label">
-          <span class="option-name">9 — Playfair Display</span>
-          <span class="option-note">High-contrast, fashion-editorial serif; dramatic headings</span>
+          <span class="option-name">9 — IBM Plex Sans</span>
+          <span class="option-note">Engineered, technical sans; academic and precise</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
@@ -448,11 +441,10 @@
           </div>
         </div>
       </section>
-
       <section class="option option-10">
         <div class="option-label">
-          <span class="option-name">10 — EB Garamond</span>
-          <span class="option-note">Classic old-style Garamond; timeless and literary</span>
+          <span class="option-name">10 — Bricolage Grotesque</span>
+          <span class="option-note">Characterful contemporary grotesque with a bit of personality</span>
         </div>
         <div class="sample">
           <p class="sample-name">Hongbo Fang</p>
