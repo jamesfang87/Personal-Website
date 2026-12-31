@@ -141,8 +141,8 @@ function renderProject(project) {
             <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
         </section>
-        ${renderReleaseSummary(project)}
         ${renderAcknowledgements(project)}
+        ${renderReleaseSummary(project)}
       </main>
     `;
   }

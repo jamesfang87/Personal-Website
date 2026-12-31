@@ -1035,7 +1035,7 @@ body[data-project="placard"] .site-header .container,
 /* Project acknowledgements */
 
 .paper-acknowledgements {
-  padding: 0 0 clamp(56px, 7vw, 88px);
+  padding: 0 0 clamp(28px, 4vw, 44px);
 }
 
 .paper-acknowledgements .container {
