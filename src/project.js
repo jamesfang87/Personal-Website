@@ -55,19 +55,21 @@ function renderProject(project) {
     ${renderHeader()}
     <main id="main">
       <section class="paper-hero">
-        <div class="container paper-grid">
-          ${renderVisual(project)}
-          <div class="paper-copy">
-            <h1 class="paper-title">${esc(project.title)}</h1>
-            <p class="paper-authors">${esc(site.name)}</p>
-            <p class="paper-affiliation">The University of Texas at Austin</p>
-            <div class="paper-actions">
-              <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
-                ${icons.github}<span>Code</span>
-              </a>
+        <div class="container">
+          <h1 class="paper-title">${esc(project.title)}</h1>
+          <div class="paper-grid">
+            ${renderVisual(project)}
+            <div class="paper-copy">
+              <p class="paper-authors">${esc(site.name)}</p>
+              <p class="paper-affiliation">The University of Texas at Austin</p>
+              <div class="paper-actions">
+                <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
+                  ${icons.github}<span>Code</span>
+                </a>
+              </div>
+              <p class="paper-lead">${highlightName(project.description, project.name)}</p>
+              <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
             </div>
-            <p class="paper-lead">${highlightName(project.description, project.name)}</p>
-            <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
         </div>
       </section>
@@ -85,11 +87,9 @@ function init() {
       ${renderHeader()}
       <main id="main">
         <section class="paper-hero">
-          <div class="container paper-grid">
-            <div class="paper-copy">
-              <h1 class="paper-title">Project not found</h1>
-              <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
-            </div>
+          <div class="container">
+            <h1 class="paper-title">Project not found</h1>
+            <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
         </section>
       </main>
