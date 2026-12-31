@@ -543,17 +543,9 @@ body[data-project="placard"] .site-header .container {
   font-size: 0.92rem;
 }
 
-.paper-back--top {
-  margin: 0 0 16px;
-  font-size: 0.9rem;
-}
-
-.paper-back--top a {
-  color: var(--ink-muted);
-}
-
-.paper-back--top a:hover {
-  color: var(--link);
+.paper-back--centered {
+  margin-top: 30px;
+  text-align: center;
 }
 
 /* Release notes */
