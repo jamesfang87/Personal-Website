@@ -27,20 +27,48 @@ function highlightName(description, name) {
   return `${safeDesc.slice(0, index)}<strong>${safeName}</strong>${safeDesc.slice(index + safeName.length)}`;
 }
 
+function renderVisual(project) {
+  if (project.artworks?.length) {
+    const cards = project.artworks
+      .map(
+        (art, i) => `
+          <figure class="placard-card placard-card--${i + 1}">
+            <div class="placard-frame placard-frame--${esc(art.frame)}">
+              <img src="${esc(art.src)}" alt="" decoding="async" />
+            </div>
+          </figure>`,
+      )
+      .join('');
+    return `
+      <figure class="paper-visual paper-visual--placard" role="img" aria-label="${esc(project.imageAlt)}">
+        ${cards}
+      </figure>`;
+  }
+  return `
+    <figure class="paper-visual">
+      <img src="${esc(project.image)}" alt="${esc(project.imageAlt)}" decoding="async" />
+    </figure>`;
+}
+
 function renderProject(project) {
   return `
     ${renderHeader()}
     <main id="main">
       <section class="paper-hero">
-        <div class="container paper-container">
-          <h1 class="paper-title">${esc(project.title)}</h1>
-          <p class="paper-authors">${esc(site.name)}</p>
-          <p class="paper-affiliation">The University of Texas at Austin</p>
-          <div class="paper-actions">
-            <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <div class="container paper-grid">
+          ${renderVisual(project)}
+          <div class="paper-copy">
+            <h1 class="paper-title">${esc(project.title)}</h1>
+            <p class="paper-authors">${esc(site.name)}</p>
+            <p class="paper-affiliation">The University of Texas at Austin</p>
+            <div class="paper-actions">
+              <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
+                ${icons.github}<span>Code</span>
+              </a>
+            </div>
+            <p class="paper-lead">${highlightName(project.description, project.name)}</p>
+            <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
-          <p class="paper-lead">${highlightName(project.description, project.name)}</p>
-          <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
         </div>
       </section>
     </main>
@@ -57,9 +85,11 @@ function init() {
       ${renderHeader()}
       <main id="main">
         <section class="paper-hero">
-          <div class="container paper-container">
-            <h1 class="paper-title">Project not found</h1>
-            <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
+          <div class="container paper-grid">
+            <div class="paper-copy">
+              <h1 class="paper-title">Project not found</h1>
+              <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
+            </div>
           </div>
         </section>
       </main>

@@ -58,6 +58,8 @@ export const site = {
         name: 'Phi',
         title: 'Phi: A Programming Language Built Around Mutable Value Semantics',
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
+        image: './projects/phi.svg',
+        imageAlt: 'A phi glyph drawn as a cloud of blue dots on a dark background',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, built around mutable value semantics.',
       },
@@ -66,6 +68,8 @@ export const site = {
         name: 'NanoJAX',
         title: 'NanoJAX: A Lightweight Autodiff Library',
         repo: 'https://github.com/jamesfang87/NanoJAX',
+        image: './projects/nanojax.svg',
+        imageAlt: 'A d/dx glyph drawn as a cloud of blue dots on a dark background',
         description:
           'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
       },
@@ -74,6 +78,15 @@ export const site = {
         name: 'Placard',
         title: 'Placard: An Open-Source Art Museum Trading Card Game',
         repo: 'https://github.com/jamesfang87/placard',
+        imageAlt: 'A fanned hand of framed artworks from Placard',
+        artworks: [
+          { src: './art/the-kiss.jpg', frame: 'gold' },
+          { src: './art/starry-night.jpg', frame: 'walnut' },
+          { src: './art/girl-pearl.jpg', frame: 'ebony' },
+          { src: './art/great-wave.jpg', frame: 'lacquer' },
+          { src: './art/birth-of-venus.jpg', frame: 'ivory' },
+          { src: './art/mona-lisa.jpg', frame: 'silver' },
+        ],
         description:
           'Placard is an open-source art museum trading card game. You can photograph works in the room to mint Field Capture cards, open daily Archive packs, complete themed collections, and trade with friends.',
       },
