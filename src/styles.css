@@ -120,6 +120,27 @@ img {
   opacity: 0.7;
 }
 
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.header-link:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.header-link.is-current {
+  color: var(--ink);
+}
+
 .socials {
   display: flex;
   align-items: center;
@@ -382,7 +403,11 @@ img {
 }
 
 .paper-hero--split .container {
-  max-width: calc(916px + var(--pad) * 2);
+  max-width: calc(860px + var(--pad) * 2);
+}
+
+.paper-hero--split ~ .paper-releases .container {
+  max-width: calc(860px + var(--pad) * 2);
 }
 
 .paper-hero--split .paper-title {
@@ -401,7 +426,7 @@ img {
 
 .paper-grid {
   display: grid;
-  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 420px) minmax(0, 355px);
   align-items: center;
   gap: clamp(28px, 4.5vw, 56px);
 }
@@ -907,6 +932,80 @@ img {
 .placard-frame--silver {
   --f1: #e9edf3; --f2: #9ba2ae; --f3: #565d69; --f4: #272c35;
   --glint: rgba(252, 253, 255, 0.94); --lip: rgba(30, 34, 42, 0.88);
+}
+
+/* Blog */
+
+.blog-hero {
+  padding: clamp(40px, 6vw, 72px) 0 0;
+}
+
+.blog-container {
+  max-width: calc(860px + var(--pad) * 2);
+}
+
+.blog-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #333333;
+}
+
+.blog-intro {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+.blog-body {
+  padding: clamp(26px, 4vw, 40px) 0 clamp(64px, 8vw, 104px);
+}
+
+.blog-post {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.blog-post-date {
+  margin: 0 0 4px;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.blog-post-title {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #222222;
+}
+
+.blog-post-title a {
+  color: inherit;
+}
+
+.blog-post-title a:hover {
+  color: var(--link);
+}
+
+.blog-post-summary {
+  margin: 0;
+  max-width: 70ch;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: #4b4b4b;
+}
+
+.blog-empty {
+  margin: 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 0.97rem;
+  color: var(--ink-muted);
 }
 
 /* ── Responsive ──────────────────────────────────────────────── */

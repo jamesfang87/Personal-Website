@@ -9,7 +9,10 @@ function renderHeader() {
   return `
     <header class="site-header">
       <div class="container header-inner">
-        <a class="site-title" href="./index.html">← Home</a>
+        <div class="header-left">
+          <a class="site-title" href="./index.html">← Home</a>
+          <a class="header-link" href="./blog.html">Blog</a>
+        </div>
         <nav class="socials" aria-label="Social links">
           <a href="${esc(socials.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">${icons.github}</a>
           <a href="${esc(socials.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">${icons.linkedin}</a>

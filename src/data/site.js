@@ -63,6 +63,20 @@ export const site = {
     ],
   },
 
+  blog: {
+    title: 'Blog',
+    intro: '',
+    // Add posts here. An optional href turns the title into a link.
+    posts: [
+      // {
+      //   date: 'Mar 2026',
+      //   title: 'Post title',
+      //   summary: 'A short summary of the post.',
+      //   href: './posts/my-post.html',
+      // },
+    ],
+  },
+
   projects: {
     title: 'Projects',
     items: [
