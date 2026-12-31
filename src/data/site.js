@@ -127,7 +127,7 @@ export const site = {
       {
         slug: 'placard',
         name: 'Placard',
-        title: 'Placard: An Open-Source Art Museum Trading Card Game',
+        title: 'Placard: An Open-Source Art Museum Trading Card\nGame',
         repo: 'https://github.com/jamesfang87/placard',
         imageAlt: 'A fanned hand of framed artworks from Placard',
         artworks: [

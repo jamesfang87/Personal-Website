@@ -415,6 +415,7 @@ img {
   max-width: none;
   font-size: clamp(1.7rem, 3.2vw, 2.3rem);
   line-height: 1.15;
+  white-space: pre-line;
   text-wrap: wrap;
 }
 
