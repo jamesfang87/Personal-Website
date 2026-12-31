@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serif font options — Hongbo Fang</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=EB+Garamond:wght@400;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Libre+Baskerville:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,500&family=Lora:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Playfair+Display:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Spectral:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        --ink: #141414;
+        --soft: #444;
+        --muted: #777;
+        --line: #e6e6e6;
+        --link: #1f4e9c;
+        --label: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        background: #fff;
+      }
+
+      body {
+        margin: 0;
+        background: #fff;
+        color: var(--ink);
+        font-family: var(--label);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 44px 28px 96px;
+      }
+
+      .intro h1 {
+        margin: 0 0 8px;
+        font-size: 1.35rem;
+        letter-spacing: -0.01em;
+      }
+
+      .intro p {
+        margin: 0 0 10px;
+        color: var(--soft);
+        font-size: 0.98rem;
+        max-width: 70ch;
+      }
+
+      .option {
+        padding: 36px 0 40px;
+        border-top: 1px solid var(--line);
+      }
+
+      .option-label {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 22px;
+        font-family: var(--label);
+      }
+
+      .option-name {
+        font-size: 0.82rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink);
+      }
+
+      .option-note {
+        font-size: 0.84rem;
+        color: var(--muted);
+      }
+
+      .sample {
+        font-family: var(--serif);
+        font-optical-sizing: auto;
+      }
+
+      .sample-name {
+        margin: 0 0 10px;
+        font-size: clamp(2.3rem, 4.6vw, 3.2rem);
+        font-weight: var(--name-weight, 500);
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+      }
+
+      .sample-desc {
+        margin: 0 0 24px;
+        max-width: 62ch;
+        font-size: 1.04rem;
+        line-height: 1.7;
+        color: var(--soft);
+      }
+
+      .sample-section-title {
+        margin: 0 0 10px;
+        font-size: 1.55rem;
+        font-weight: var(--name-weight, 500);
+        line-height: 1.15;
+      }
+
+      .sample-row {
+        display: grid;
+        grid-template-columns: 52px minmax(0, 1fr);
+        gap: 12px;
+        font-size: 0.97rem;
+        color: var(--soft);
+      }
+
+      .sample-date {
+        color: var(--muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .sample-grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 28px;
+        align-items: start;
+      }
+
+      .option-1 { --serif: 'Literata', Georgia, serif; --name-weight: 500; }
+      .option-2 { --serif: 'Newsreader', Georgia, serif; --name-weight: 500; }
+      .option-3 { --serif: 'Source Serif 4', Georgia, serif; --name-weight: 600; }
+      .option-4 { --serif: 'Lora', Georgia, serif; --name-weight: 500; }
+      .option-5 { --serif: 'Crimson Pro', Georgia, serif; --name-weight: 600; }
+      .option-6 { --serif: 'Spectral', Georgia, serif; --name-weight: 500; }
+      .option-7 { --serif: 'Libre Baskerville', Georgia, serif; --name-weight: 700; }
+      .option-8 { --serif: 'Fraunces', Georgia, serif; --name-weight: 500; }
+      .option-9 { --serif: 'Playfair Display', Georgia, serif; --name-weight: 500; }
+      .option-10 { --serif: 'EB Garamond', Georgia, serif; --name-weight: 600; }
+
+      @media (max-width: 640px) {
+        .sample-grid {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 18px;
+        }
+
+        .option {
+          padding: 28px 0 32px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="intro">
+        <h1>Pick a serif for the homepage</h1>
+        <p>
+          Each option below renders the same homepage content — your name, description, a section heading, and a
+          news item — in a different serif family. Tell me the number (or name) you like best and I'll apply it.
+        </p>
+        <p><a href="./index.html">← Back to current site</a></p>
+      </div>
+
+      <section class="option option-1">
+        <div class="option-label">
+          <span class="option-name">1 — Literata</span>
+          <span class="option-note">Warm, modern book serif; very readable at text sizes</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-2">
+        <div class="option-label">
+          <span class="option-name">2 — Newsreader</span>
+          <span class="option-note">Crisp editorial serif with optical sizing; refined and contemporary</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-3">
+        <div class="option-label">
+          <span class="option-name">3 — Source Serif 4</span>
+          <span class="option-note">Adobe's modern academic serif; clean, sturdy, and understated</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-4">
+        <div class="option-label">
+          <span class="option-name">4 — Lora</span>
+          <span class="option-note">Contemporary serif with soft brushed curves; friendly and clean</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-5">
+        <div class="option-label">
+          <span class="option-name">5 — Crimson Pro</span>
+          <span class="option-note">Classic bookish serif; traditional academic feel</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-6">
+        <div class="option-label">
+          <span class="option-name">6 — Spectral</span>
+          <span class="option-note">Elegant, airy serif designed for screens; editorial and calm</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-7">
+        <div class="option-label">
+          <span class="option-name">7 — Libre Baskerville</span>
+          <span class="option-note">Traditional Baskerville; formal and scholarly</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-8">
+        <div class="option-label">
+          <span class="option-name">8 — Fraunces</span>
+          <span class="option-note">Characterful modern display serif with soft, quirky curves</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-9">
+        <div class="option-label">
+          <span class="option-name">9 — Playfair Display</span>
+          <span class="option-note">High-contrast, fashion-editorial serif; dramatic headings</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="option option-10">
+        <div class="option-label">
+          <span class="option-name">10 — EB Garamond</span>
+          <span class="option-note">Classic old-style Garamond; timeless and literary</span>
+        </div>
+        <div class="sample">
+          <p class="sample-name">Hongbo Fang</p>
+          <p class="sample-desc">
+            I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI,
+            and how machines can understand the physical world.
+          </p>
+          <div class="sample-grid">
+            <div>
+              <h2 class="sample-section-title">News</h2>
+              <div class="sample-row">
+                <span class="sample-date">2026</span>
+                <span>Released Placard, an open-source art museum trading card game.</span>
+              </div>
+            </div>
+            <div>
+              <h2 class="sample-section-title">Research</h2>
+              <div class="sample-row">
+                <span></span>
+                <span>UT Austin Computer Vision Group — learning view-invariant representations for videos.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

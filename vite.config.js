@@ -15,6 +15,7 @@ export default defineConfig({
         phi: new URL('./phi.html', import.meta.url).pathname,
         nanojax: new URL('./nanojax.html', import.meta.url).pathname,
         placard: new URL('./placard.html', import.meta.url).pathname,
+        fonts: new URL('./fonts.html', import.meta.url).pathname,
       },
     },
   },
