@@ -134,9 +134,9 @@ function renderProject(project) {
                 ${renderActions(project)}
               </div>
               <p class="paper-lead">${highlightName(project.description, project.name)}</p>
-              <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
             </div>
           </div>
+          <p class="paper-back paper-back--centered"><a href="./index.html#projects">← Back to all projects</a></p>
         </div>
       </section>
       ${renderReleaseSummary(project)}
