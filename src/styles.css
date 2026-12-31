@@ -509,6 +509,11 @@ img {
   margin: 0 0 30px;
 }
 
+.paper-hero--centered .paper-visual {
+  max-width: 560px;
+  margin: 0 auto 30px;
+}
+
 .paper-hero--centered .paper-lead {
   margin: 0 auto;
   max-width: 68ch;

@@ -70,6 +70,7 @@ function renderProject(project) {
             <div class="paper-actions">
               ${renderCodeButton(project)}
             </div>
+            ${renderVisual(project)}
             <p class="paper-lead">${highlightName(project.description, project.name)}</p>
             <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>

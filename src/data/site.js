@@ -71,6 +71,7 @@ export const site = {
         title: 'NanoJAX: A Lightweight Autodiff Library',
         repo: 'https://github.com/jamesfang87/NanoJAX',
         meta: 'Open source, 2026',
+        centered: true,
         image: './projects/nanojax.svg',
         imageAlt: 'A multi-layer neural network diagram',
         description:
