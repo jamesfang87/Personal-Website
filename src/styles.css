@@ -388,19 +388,22 @@ img {
 .paper-hero--split .paper-title {
   width: 100%;
   max-width: none;
+  font-size: clamp(1.45rem, 2.7vw, 1.9rem);
+  line-height: 1.22;
   text-wrap: wrap;
 }
 
 .paper-hero--split .paper-lead {
   max-width: none;
   text-align: left;
+  text-wrap: wrap;
 }
 
 .paper-grid {
   display: grid;
-  grid-template-columns: minmax(0, 420px) minmax(0, 440px);
+  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
   align-items: center;
-  gap: clamp(32px, 4.5vw, 56px);
+  gap: clamp(28px, 4.5vw, 56px);
 }
 
 .paper-visual {
