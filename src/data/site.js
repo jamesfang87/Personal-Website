@@ -1,5 +1,4 @@
 // ─────────────────────────────────────────────────────────────
-//  EDIT THIS FILE TO MAKE THE SITE YOURS.
 //  Every word and link on the site comes from here.
 // ─────────────────────────────────────────────────────────────
 
@@ -24,7 +23,7 @@ export const site = {
     firstName: 'Hongbo',
     lastName: 'Fang',
     statement:
-      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI, and how machines can understand the physical world.',
+      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I am an undergraduate computer science student at UT Austin working with Joungbin An in the UT Austin Computer Vision Group. Previously, I worked on sign language recognition at the UT Arlington VLM Research Lab. My research interests are computer vision, embodied AI, and how machines can understand the physical world.',
   },
 
   news: {
@@ -41,10 +40,6 @@ export const site = {
         date: 'Feb 2026',
         text: 'Released NanoJAX v0.1.0, a lightweight autodiff library with tensors, neural networks, and optimizers. See the [release notes](./releases.html?project=nanojax#v0-1-0).',
       },
-      {
-        date: 'Jan 2026',
-        text: 'Released Placard v0.1.0, an open-source art museum trading card game. Read about it in the [release notes](./releases.html?project=placard#v0-1-0).',
-      },
     ],
   },
 
@@ -54,11 +49,11 @@ export const site = {
       {
         title: 'UT Austin Computer Vision Group',
         description:
-          'My current research is on learning view-invariant representations for egocentric and exocentric videos.',
+          'I am currently working with Joungbin An on cross-view understanding for egocentric and exocentric videos.',
       },
       {
-        title: 'VLM Research Lab',
-        description: 'Previously, I worked on sign language recognition in the VLM Research Lab.',
+        title: 'UT Arlington VLM Research Lab',
+        description: 'In the VLM Research Lab at UT Arlington, I led a undergrad research team under the supervision of Prof. Vassilis Athitsos to advance isolated sign language recognition (ISLR) using contrastive learning.',
       },
     ],
   },
@@ -95,7 +90,7 @@ export const site = {
         image: './projects/phi.svg',
         imageAlt: 'A black-and-white point-cloud phi glyph',
         description:
-          'Phi is a modern programming language inspired by Hylo and Rust, built around mutable value semantics.',
+          'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety through mutable value semantics.',
         releases: [
           {
             version: 'v0.1.0',
