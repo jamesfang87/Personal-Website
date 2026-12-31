@@ -377,14 +377,14 @@ img {
 }
 
 .paper-hero--split .paper-title {
+  width: 100%;
   max-width: none;
   text-wrap: wrap;
 }
 
 .paper-hero--split .paper-lead {
   max-width: none;
-  text-align: justify;
-  hyphens: auto;
+  text-align: left;
 }
 
 .paper-grid {
