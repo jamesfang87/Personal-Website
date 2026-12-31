@@ -279,6 +279,10 @@ img {
 
 /* Research */
 
+#research .container {
+  max-width: calc(1000px + var(--pad) * 2);
+}
+
 .research-list {
   display: flex;
   flex-direction: column;
@@ -295,7 +299,7 @@ img {
 
 .research-desc {
   margin: 0;
-  max-width: 68ch;
+  max-width: 80ch;
   font-size: 0.97rem;
   color: var(--ink-soft);
   text-wrap: pretty;
