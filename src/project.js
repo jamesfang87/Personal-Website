@@ -83,7 +83,7 @@ function renderProject(project) {
   return `
     ${renderHeader()}
     <main id="main">
-      <section class="paper-hero">
+      <section class="paper-hero paper-hero--split">
         <div class="container">
           <h1 class="paper-title">${esc(project.title)}</h1>
           <div class="paper-grid">
