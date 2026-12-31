@@ -59,7 +59,7 @@ export const site = {
         title: 'Phi: A Programming Language Built Around Mutable Value Semantics',
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
         image: './projects/phi.svg',
-        imageAlt: 'A phi glyph drawn as a cloud of blue dots on a dark background',
+        imageAlt: 'A large phi glyph centered on a dark blue background',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, built around mutable value semantics.',
       },
@@ -69,7 +69,7 @@ export const site = {
         title: 'NanoJAX: A Lightweight Autodiff Library',
         repo: 'https://github.com/jamesfang87/NanoJAX',
         image: './projects/nanojax.svg',
-        imageAlt: 'A d/dx glyph drawn as a cloud of blue dots on a dark background',
+        imageAlt: 'A neural network diagram with blue hidden layers and orange outputs',
         description:
           'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
       },
