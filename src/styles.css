@@ -949,6 +949,42 @@ body[data-project="placard"] .site-header .container {
   --glint: rgba(252, 253, 255, 0.94); --lip: rgba(30, 34, 42, 0.88);
 }
 
+/* About me */
+
+.about-hero {
+  padding: clamp(40px, 6vw, 72px) 0 0;
+}
+
+.about-container {
+  max-width: calc(860px + var(--pad) * 2);
+}
+
+.about-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #333333;
+}
+
+.about-body {
+  padding: clamp(24px, 3.5vw, 36px) 0 clamp(64px, 8vw, 104px);
+}
+
+.about-text p {
+  margin: 0 0 16px;
+  max-width: 68ch;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #4b4b4b;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
 /* Blog */
 
 .blog-hero {

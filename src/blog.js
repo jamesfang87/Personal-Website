@@ -12,6 +12,7 @@ function renderHeader() {
         <div class="header-left">
           <a class="site-title" href="./index.html">← Home</a>
           <a class="header-link is-current" href="./blog.html" aria-current="page">Blog</a>
+          <a class="header-link" href="./about.html">About me</a>
         </div>
         <nav class="socials" aria-label="Social links">
           <a href="${esc(socials.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">${icons.github}</a>

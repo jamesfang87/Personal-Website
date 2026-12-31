@@ -17,6 +17,7 @@ export default defineConfig({
         placard: new URL('./placard.html', import.meta.url).pathname,
         releases: new URL('./releases.html', import.meta.url).pathname,
         blog: new URL('./blog.html', import.meta.url).pathname,
+        about: new URL('./about.html', import.meta.url).pathname,
       },
     },
   },

@@ -63,6 +63,12 @@ export const site = {
     ],
   },
 
+  about: {
+    title: 'About me',
+    // Add paragraphs here to fill in the About me page.
+    paragraphs: [],
+  },
+
   blog: {
     title: 'Blog',
     intro: '',
