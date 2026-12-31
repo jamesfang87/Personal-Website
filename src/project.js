@@ -127,6 +127,7 @@ function renderProject(project) {
     <main id="main">
       <section class="paper-hero paper-hero--split">
         <div class="container">
+          <p class="paper-back paper-back--top"><a href="./index.html#projects">← Back to all projects</a></p>
           <h1 class="paper-title">${esc(project.title)}</h1>
           <div class="paper-grid">
             ${renderVisual(project)}
@@ -139,7 +140,6 @@ function renderProject(project) {
               <p class="paper-lead">${highlightName(project.description, project.name)}</p>
             </div>
           </div>
-          <p class="paper-back paper-back--centered"><a href="./index.html#projects">← Back to all projects</a></p>
         </div>
       </section>
       ${renderReleaseSummary(project)}
