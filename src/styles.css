@@ -34,6 +34,8 @@ html {
   background: var(--bg);
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  /* Reserve the scrollbar track so centered content never shifts between short and long pages. */
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -979,7 +981,7 @@ body[data-project="placard"] .site-header .container,
 }
 
 .about-container {
-  max-width: calc(860px + var(--pad) * 2);
+  max-width: calc(var(--container) + var(--pad) * 2);
 }
 
 .about-title {
@@ -1015,7 +1017,7 @@ body[data-project="placard"] .site-header .container,
 }
 
 .blog-container {
-  max-width: calc(860px + var(--pad) * 2);
+  max-width: calc(var(--container) + var(--pad) * 2);
 }
 
 .blog-title {
