@@ -56,7 +56,44 @@ function renderActions(project) {
     <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
       ${icons.github}<span>Code</span>
     </a>
-    <a class="paper-button paper-button--secondary" href="./releases.html?project=${esc(project.slug)}">Release notes</a>`;
+    <a class="paper-button paper-button--secondary" href="#release-notes">Release notes</a>`;
+}
+
+function slugify(value) {
+  return String(value)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function renderReleaseSummary(project) {
+  const releases = project.releases || [];
+  const fullNotesHref = `./releases.html?project=${esc(project.slug)}`;
+  const rows = releases.length
+    ? releases
+        .slice(0, 3)
+        .map(
+          (release) => `
+          <a class="release-summary" href="${fullNotesHref}#${slugify(release.version)}">
+            <span class="release-version">${esc(release.version)}</span>
+            ${release.date ? `<span class="release-date">${esc(release.date)}</span>` : ''}
+            <span class="release-summary-title">${esc(release.title || 'Release')}</span>
+            <span class="release-summary-arrow" aria-hidden="true">→</span>
+          </a>`,
+        )
+        .join('')
+    : '<p class="release-empty">No release notes yet.</p>';
+
+  return `
+    <section class="paper-releases" id="release-notes" aria-labelledby="release-notes-title">
+      <div class="container">
+        <div class="paper-releases-head">
+          <h2 class="paper-releases-title" id="release-notes-title">Release notes</h2>
+          <a class="paper-releases-all" href="${fullNotesHref}">Full release notes →</a>
+        </div>
+        ${rows}
+      </div>
+    </section>`;
 }
 
 function renderProject(project) {
@@ -77,6 +114,7 @@ function renderProject(project) {
             <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
         </section>
+        ${renderReleaseSummary(project)}
       </main>
     `;
   }
@@ -101,6 +139,7 @@ function renderProject(project) {
           </div>
         </div>
       </section>
+      ${renderReleaseSummary(project)}
     </main>
   `;
 }
