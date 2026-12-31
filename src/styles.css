@@ -11,7 +11,7 @@
   --line: #e6e6e6;
   --link: #1f4e9c;
   --link-hover: #163a75;
-  --portrait: 184px;
+  --portrait: 204px;
   --pad: clamp(20px, 4vw, 40px);
   --container: 860px;
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -213,9 +213,9 @@ img {
 
 .hero-statement {
   margin: 0;
-  max-width: 56ch;
-  font-size: clamp(1rem, 1.3vw, 1.06rem);
-  line-height: 1.7;
+  max-width: 58ch;
+  font-size: clamp(0.94rem, 1.15vw, 0.99rem);
+  line-height: 1.68;
   color: var(--ink-soft);
   text-wrap: pretty;
 }
@@ -1125,7 +1125,7 @@ body[data-project="placard"] .site-header .container,
 
 @media (max-width: 640px) {
   :root {
-    --portrait: 132px;
+    --portrait: 146px;
   }
 
   .site-header {
