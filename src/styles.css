@@ -1032,6 +1032,39 @@ body[data-project="placard"] .site-header .container,
   margin-bottom: 0;
 }
 
+/* Project acknowledgements */
+
+.paper-acknowledgements {
+  padding: 0 0 clamp(56px, 7vw, 88px);
+}
+
+.paper-acknowledgements .container {
+  max-width: calc(var(--container) + var(--pad) * 2);
+}
+
+.paper-acknowledgements-title {
+  margin: 0 0 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #333333;
+}
+
+.paper-acknowledgements-body p {
+  margin: 0 0 12px;
+  max-width: 72ch;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #4b4b4b;
+}
+
+.paper-acknowledgements-body p:last-child {
+  margin-bottom: 0;
+}
+
 /* Blog */
 
 .blog-hero {

@@ -102,6 +102,10 @@ export const site = {
             ],
           },
         ],
+        // Shown at the bottom of the Phi page. Inline links: [label](https://...).
+        acknowledgements: [
+          // 'Thanks to ...',
+        ],
       },
       {
         slug: 'nanojax',

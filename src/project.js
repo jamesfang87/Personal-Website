@@ -4,6 +4,13 @@ import { site } from './data/site.js';
 import { escapeHtml as esc } from './lib/utils.js';
 import { icons } from './icons.js';
 
+function renderInlineLinks(text) {
+  return esc(text).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, label, href) => {
+    const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
+    return `<a href="${safeHref}">${label}</a>`;
+  });
+}
+
 function renderHeader() {
   const { socials } = site;
   return `
@@ -100,6 +107,22 @@ function renderReleaseSummary(project) {
     </section>`;
 }
 
+function renderAcknowledgements(project) {
+  if (!Array.isArray(project.acknowledgements)) return '';
+  const paragraphs = project.acknowledgements.length
+    ? project.acknowledgements
+        .map((text) => `<p>${renderInlineLinks(text)}</p>`)
+        .join('')
+    : '';
+  return `
+    <section class="paper-acknowledgements" id="acknowledgements" aria-labelledby="acknowledgements-title">
+      <div class="container">
+        <h2 class="paper-acknowledgements-title" id="acknowledgements-title">Acknowledgements</h2>
+        <div class="paper-acknowledgements-body">${paragraphs}</div>
+      </div>
+    </section>`;
+}
+
 function renderProject(project) {
   if (project.centered) {
     return `
@@ -119,6 +142,7 @@ function renderProject(project) {
           </div>
         </section>
         ${renderReleaseSummary(project)}
+        ${renderAcknowledgements(project)}
       </main>
     `;
   }
