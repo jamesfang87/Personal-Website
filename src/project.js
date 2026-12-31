@@ -50,7 +50,34 @@ function renderVisual(project) {
     </figure>`;
 }
 
+function renderCodeButton(project) {
+  return `
+    <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
+      ${icons.github}<span>Code</span>
+    </a>`;
+}
+
 function renderProject(project) {
+  if (project.centered) {
+    return `
+      ${renderHeader()}
+      <main id="main">
+        <section class="paper-hero paper-hero--centered">
+          <div class="container paper-centered">
+            <h1 class="paper-title">${esc(project.title)}</h1>
+            <p class="paper-authors">${esc(site.name)}</p>
+            <p class="paper-affiliation">The University of Texas at Austin</p>
+            <div class="paper-actions">
+              ${renderCodeButton(project)}
+            </div>
+            <p class="paper-lead">${highlightName(project.description, project.name)}</p>
+            <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
+          </div>
+        </section>
+      </main>
+    `;
+  }
+
   return `
     ${renderHeader()}
     <main id="main">
@@ -63,9 +90,7 @@ function renderProject(project) {
               <p class="paper-authors">${esc(site.name)}</p>
               <p class="paper-affiliation">The University of Texas at Austin</p>
               <div class="paper-actions">
-                <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
-                  ${icons.github}<span>Code</span>
-                </a>
+                ${renderCodeButton(project)}
               </div>
               <p class="paper-lead">${highlightName(project.description, project.name)}</p>
               <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
