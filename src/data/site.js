@@ -24,7 +24,7 @@ export const site = {
     firstName: 'Hongbo',
     lastName: 'Fang',
     statement:
-      'I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI, and how machines can understand the physical world.',
+      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I am an undergraduate computer science student at UT Austin interested in computer vision, embodied AI, and how machines can understand the physical world.',
   },
 
   news: {
