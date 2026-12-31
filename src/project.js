@@ -5,11 +5,11 @@ import { escapeHtml as esc } from './lib/utils.js';
 import { icons } from './icons.js';
 
 function renderHeader() {
-  const { socials, name } = site;
+  const { socials } = site;
   return `
     <header class="site-header">
       <div class="container header-inner">
-        <a class="site-title" href="./index.html">← ${esc(name)}</a>
+        <a class="site-title" href="./index.html">← Home</a>
         <nav class="socials" aria-label="Social links">
           <a href="${esc(socials.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">${icons.github}</a>
           <a href="${esc(socials.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">${icons.linkedin}</a>
