@@ -29,10 +29,21 @@ export const site = {
 
   news: {
     title: 'News',
+    // Write links inline as [label](./phi.html#v0-1-0) or [label](https://...).
+    // Release anchors are the version with dots replaced by hyphens (v0.1.0 → #v0-1-0).
     items: [
-      { date: 'Jan 2026', text: 'Released Placard, an open-source art museum trading card game.' },
-      { date: 'Feb 2026', text: 'Released NanoJAX, a lightweight autodiff library with tensors, neural networks, and optimizers.' },
-      { date: 'Mar 2026', text: 'Released Phi, a programming language built around mutable value semantics.' },
+      {
+        date: 'Mar 2026',
+        text: 'Phi v0.1.0 is out: a programming language built around mutable value semantics. Read the [release notes](./phi.html#v0-1-0) for details.',
+      },
+      {
+        date: 'Feb 2026',
+        text: 'Released NanoJAX v0.1.0, a lightweight autodiff library with tensors, neural networks, and optimizers. See the [release notes](./nanojax.html#v0-1-0).',
+      },
+      {
+        date: 'Jan 2026',
+        text: 'Released Placard v0.1.0, an open-source art museum trading card game. Read about it in the [release notes](./placard.html#v0-1-0).',
+      },
     ],
   },
 
@@ -64,6 +75,17 @@ export const site = {
         imageAlt: 'A black-and-white point-cloud phi glyph',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, built around mutable value semantics.',
+        releases: [
+          {
+            version: 'v0.1.0',
+            date: 'Mar 2026',
+            title: 'Initial release',
+            notes: [
+              'First public release of Phi, a modern programming language inspired by Hylo and Rust.',
+              'Built around mutable value semantics.',
+            ],
+          },
+        ],
       },
       {
         slug: 'nanojax',
@@ -75,6 +97,17 @@ export const site = {
         imageAlt: 'VGG-16 style convolutional neural network architecture diagram',
         description:
           'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
+        releases: [
+          {
+            version: 'v0.1.0',
+            date: 'Feb 2026',
+            title: 'Initial release',
+            notes: [
+              'First public release of NanoJAX.',
+              'Includes a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
+            ],
+          },
+        ],
       },
       {
         slug: 'placard',
@@ -92,6 +125,18 @@ export const site = {
         ],
         description:
           'Placard is an open-source art museum trading card game. You can photograph works in the room to mint Field Capture cards, open daily Archive packs, complete themed collections, and trade with friends.',
+        releases: [
+          {
+            version: 'v0.1.0',
+            date: 'Jan 2026',
+            title: 'Initial release',
+            notes: [
+              'First public release of Placard, an open-source art museum trading card game.',
+              'Photograph works in the room to mint Field Capture cards.',
+              'Open daily Archive packs, complete themed collections, and trade with friends.',
+            ],
+          },
+        ],
       },
     ],
   },

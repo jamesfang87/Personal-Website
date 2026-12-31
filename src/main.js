@@ -45,6 +45,13 @@ function renderHero() {
   `;
 }
 
+function renderNewsText(text) {
+  return esc(text).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, label, href) => {
+    const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
+    return `<a class="news-link" href="${safeHref}">${label}</a>`;
+  });
+}
+
 function renderNews() {
   const { news } = site;
   return `
@@ -57,7 +64,7 @@ function renderNews() {
               (item) => `
             <li class="news-item">
               <span class="news-date">${esc(item.date)}</span>
-              <span class="news-text">${esc(item.text)}</span>
+              <span class="news-text">${renderNewsText(item.text)}</span>
             </li>`,
             )
             .join('')}
