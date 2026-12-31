@@ -1,72 +1,63 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="900" viewBox="152 -38 527 395" preserveAspectRatio="xMidYMid meet">
-<g>
-    <ellipse style="fill:#7f7f7f;" cx="355" cy="45" rx="35" ry="35"/>
-    <ellipse style="fill:none;fill-opacity:0;stroke-width:4;stroke:#000000;" cx="355" cy="45" rx="35" ry="35"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="310.264" y1="44.9715" x2="154.371" y2="44.5144"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="317.764,44.9934 307.749,49.9641 310.264,44.9715 307.779,39.9641"/>
-    <path style="fill:#000000;stroke-width:2;stroke:#000000;" d="M 154.371 44.5144 C 154.383,40.5144 158.395,36.5262 162.395,36.5379 C 166.395,36.5496 170.383,40.5613 170.371,44.5613 C 170.359,48.5613 166.348,52.5495 162.348,52.5378 C 158.348,52.5261 154.359,48.5144 154.371,44.5144z"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="313.795" y1="62.4094" x2="154.337" y2="134.6"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="320.627,59.3162 313.579,67.9955 313.795,62.4094 309.455,58.8856"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="322.945" y1="76.1831" x2="154.302" y2="224.686"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="328.574,71.2266 324.373,81.5878 322.945,76.1831 317.764,74.0828"/>
-    <ellipse style="fill:#7f7f7f;stroke-width:4;stroke:#000000;" cx="355" cy="135" rx="35" ry="35"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="310.264" y1="134.977" x2="154.337" y2="134.6"/>
-    <polygon style="fill: #000000" points="317.764,134.995 307.752,139.97 310.264,134.977 307.776,129.97"/>
-    <polygon style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" points="317.764,134.995 307.752,139.97 310.264,134.977 307.776,129.97"/>
-    <path style="fill: #000000" d="M 154.337 134.6 C 154.346,130.6 158.356,126.61 162.356,126.62 C 166.356,126.629 170.346,130.639 170.337,134.639 C 170.327,138.639 166.317,142.629 162.317,142.619 C 158.317,142.61 154.327,138.6 154.337,134.6z"/>
-    <path style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" d="M 154.337 134.6 C 154.346,130.6 158.356,126.61 162.356,126.62 C 166.356,126.629 170.346,130.639 170.337,134.639 C 170.327,138.639 166.317,142.629 162.317,142.619 C 158.317,142.61 154.327,138.6 154.337,134.6"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="313.796" y1="152.413" x2="154.302" y2="224.686"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="320.627,149.317 313.583,157.999 313.796,152.413 309.455,148.89"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="313.812" y1="117.551" x2="154.371" y2="44.5144"/>
-    <polygon style="fill: #000000;stroke-width:2;stroke:#000000;" points="320.631,120.675 309.457,121.056 313.812,117.551 313.622,111.964"/>
-    <ellipse style="fill:#7f7f7f;stroke-width:4;stroke:#000000;" cx="355" cy="225" rx="35" ry="35"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="310.264" y1="224.982" x2="154.302" y2="224.686"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="317.764,224.996 307.754,229.977 310.264,224.982 307.773,219.977"/>
-    <path style="fill:#000000;stroke-width:2;stroke:#000000;" d="M 154.302 224.686 C 154.31,220.686 158.317,216.694 162.317,216.701 C 166.317,216.709 170.31,220.716 170.302,224.716 C 170.294,228.716 166.287,232.709 162.287,232.701 C 158.287,232.694 154.294,228.686 154.302,224.686z"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="313.81" y1="207.556" x2="154.337" y2="134.6"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="320.631,210.676 309.457,211.062 313.81,207.556 313.617,201.969"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="322.963" y1="193.798" x2="154.371" y2="44.5144"/>
-    <polygon style="fill: #000000;stroke-width:2;stroke:#000000;" points="328.578,198.77 317.776,195.884 322.963,193.798 324.406,188.397"/>
-    <ellipse style="fill: #7f7f7f;stroke-width:4;stroke:#000000;" cx="542.612" cy="90.1854" rx="35" ry="35"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="498.524" y1="86.6937" x2="390" y2="45"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="505.525,89.3835 494.397,90.4645 498.524,86.6937 497.983,81.1297"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="500.856" y1="106.04" x2="390" y2="135"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="508.113,104.145 499.701,111.51 500.856,106.04 497.173,101.834"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="510.485" y1="121.286" x2="390" y2="225"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="516.169,116.393 511.852,126.706 510.485,121.286 505.329,119.127"/>
-    <ellipse style="fill:#7f7f7f;stroke-width:4;stroke:#000000;" cx="542.612" cy="180.185" rx="35" ry="35"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="498.514" y1="183.652" x2="390" y2="225"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="505.522,180.982 497.958,189.215 498.514,183.652 494.398,179.87"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="500.863" y1="164.304" x2="390" y2="135"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="508.114,166.22 497.168,168.499 500.863,164.304 499.724,158.831"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="510.496" y1="149.073" x2="390" y2="45"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="516.172,153.975 505.336,151.223 510.496,149.073 511.872,143.655"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="668.254" y1="90.2047" x2="577.612" y2="90.1854"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="675.754,90.2063 665.753,95.2042 668.254,90.2047 665.755,85.2042"/>
-    <line style="fill:none;fill-opacity:0;stroke-width:2;stroke:#000000;" x1="668.27" y1="180.189" x2="577.612" y2="180.185"/>
-    <polygon style="fill:#000000;stroke-width:2;stroke:#000000;" points="675.77,180.19 665.77,185.189 668.27,180.189 665.77,175.189"/>
-  </g>
-  <switch>
-  	  <g systemLanguage="de">
-		<text font-size="15.8044" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="356.5" y="297.522">
-		  <tspan x="356.5" y="297.522">verborgene Schicht</tspan>
-		</text>
-		<text font-size="15.8044" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="541.175" y="297.5">
-		  <tspan x="541.175" y="297.5">Ausgabeschicht</tspan>
-		</text>
-	  </g>
-	  <g systemLanguage="en">
-		<text font-size="15.8044" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="356.5" y="297.522">
-		  <tspan x="356.5" y="297.522">hidden layer</tspan>
-		</text>
-		<text font-size="15.8044" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="541.175" y="297.5">
-		  <tspan x="541.175" y="297.5">output layer</tspan>
-		</text>
-	  </g>
-	  <g systemLanguage="none">
-	  </g>
-	  <g>
-	  </g>
-  </switch>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 Z" fill="#555555"/>
+  </marker>
+</defs>
+<rect width="1200" height="900" fill="#ffffff"/>
+<rect x="68" y="370" width="160" height="160" rx="5" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="78.0" y="380.0" width="35.0" height="35.0" fill="#e9ecf2" stroke="#ffffff" stroke-width="1"/><rect x="113.0" y="380.0" width="35.0" height="35.0" fill="#d3d9e5" stroke="#ffffff" stroke-width="1"/><rect x="148.0" y="380.0" width="35.0" height="35.0" fill="#bcc6da" stroke="#ffffff" stroke-width="1"/><rect x="183.0" y="380.0" width="35.0" height="35.0" fill="#9fadc9" stroke="#ffffff" stroke-width="1"/><rect x="78.0" y="415.0" width="35.0" height="35.0" fill="#7f91b3" stroke="#ffffff" stroke-width="1"/><rect x="113.0" y="415.0" width="35.0" height="35.0" fill="#cdd5e3" stroke="#ffffff" stroke-width="1"/><rect x="148.0" y="415.0" width="35.0" height="35.0" fill="#b4bfd5" stroke="#ffffff" stroke-width="1"/><rect x="183.0" y="415.0" width="35.0" height="35.0" fill="#dfe4ee" stroke="#ffffff" stroke-width="1"/><rect x="78.0" y="450.0" width="35.0" height="35.0" fill="#e9ecf2" stroke="#ffffff" stroke-width="1"/><rect x="113.0" y="450.0" width="35.0" height="35.0" fill="#d3d9e5" stroke="#ffffff" stroke-width="1"/><rect x="148.0" y="450.0" width="35.0" height="35.0" fill="#bcc6da" stroke="#ffffff" stroke-width="1"/><rect x="183.0" y="450.0" width="35.0" height="35.0" fill="#9fadc9" stroke="#ffffff" stroke-width="1"/><rect x="78.0" y="485.0" width="35.0" height="35.0" fill="#7f91b3" stroke="#ffffff" stroke-width="1"/><rect x="113.0" y="485.0" width="35.0" height="35.0" fill="#cdd5e3" stroke="#ffffff" stroke-width="1"/><rect x="148.0" y="485.0" width="35.0" height="35.0" fill="#b4bfd5" stroke="#ffffff" stroke-width="1"/><rect x="183.0" y="485.0" width="35.0" height="35.0" fill="#dfe4ee" stroke="#ffffff" stroke-width="1"/>
+<text x="148" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Input</text>
+<line x1="238" y1="450" x2="274" y2="450" stroke="#555555" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="320" y="358" width="132" height="132" rx="4" fill="#dde3f0" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="306" y="372" width="132" height="132" rx="4" fill="#eef1f8" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="292" y="386" width="132" height="132" rx="4" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="292.0" y="386.0" width="33.0" height="33.0" fill="#e6ecfa" stroke="#c3cadb" stroke-width="1"/><rect x="325.0" y="386.0" width="33.0" height="33.0" fill="#d2ddf4" stroke="#c3cadb" stroke-width="1"/><rect x="358.0" y="386.0" width="33.0" height="33.0" fill="#bccbe9" stroke="#c3cadb" stroke-width="1"/><rect x="391.0" y="386.0" width="33.0" height="33.0" fill="#a2b7de" stroke="#c3cadb" stroke-width="1"/><rect x="292.0" y="419.0" width="33.0" height="33.0" fill="#dbe4f6" stroke="#c3cadb" stroke-width="1"/><rect x="325.0" y="419.0" width="33.0" height="33.0" fill="#c5d3ef" stroke="#c3cadb" stroke-width="1"/><rect x="358.0" y="419.0" width="33.0" height="33.0" fill="#e6ecfa" stroke="#c3cadb" stroke-width="1"/><rect x="391.0" y="419.0" width="33.0" height="33.0" fill="#d2ddf4" stroke="#c3cadb" stroke-width="1"/><rect x="292.0" y="452.0" width="33.0" height="33.0" fill="#bccbe9" stroke="#c3cadb" stroke-width="1"/><rect x="325.0" y="452.0" width="33.0" height="33.0" fill="#a2b7de" stroke="#c3cadb" stroke-width="1"/><rect x="358.0" y="452.0" width="33.0" height="33.0" fill="#dbe4f6" stroke="#c3cadb" stroke-width="1"/><rect x="391.0" y="452.0" width="33.0" height="33.0" fill="#c5d3ef" stroke="#c3cadb" stroke-width="1"/><rect x="292.0" y="485.0" width="33.0" height="33.0" fill="#e6ecfa" stroke="#c3cadb" stroke-width="1"/><rect x="325.0" y="485.0" width="33.0" height="33.0" fill="#d2ddf4" stroke="#c3cadb" stroke-width="1"/><rect x="358.0" y="485.0" width="33.0" height="33.0" fill="#bccbe9" stroke="#c3cadb" stroke-width="1"/><rect x="391.0" y="485.0" width="33.0" height="33.0" fill="#a2b7de" stroke="#c3cadb" stroke-width="1"/>
+<rect x="292" y="386" width="132" height="132" rx="4" fill="none" stroke="#1f1f1f" stroke-width="3"/>
+<text x="374" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Convolution</text>
+<line x1="462" y1="450" x2="496" y2="450" stroke="#555555" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="522" y="398" width="98" height="98" rx="4" fill="#e1e8f6" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="512" y="408" width="98" height="98" rx="4" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="512.0" y="408.0" width="49.0" height="49.0" fill="#dfe7f7" stroke="#c3cadb" stroke-width="1"/><rect x="561.0" y="408.0" width="49.0" height="49.0" fill="#c7d4ee" stroke="#c3cadb" stroke-width="1"/><rect x="512.0" y="457.0" width="49.0" height="49.0" fill="#afc1e3" stroke="#c3cadb" stroke-width="1"/><rect x="561.0" y="457.0" width="49.0" height="49.0" fill="#dfe7f7" stroke="#c3cadb" stroke-width="1"/>
+<rect x="512" y="408" width="98" height="98" rx="4" fill="none" stroke="#1f1f1f" stroke-width="3"/>
+<text x="562" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Pooling</text>
+<line x1="618" y1="450" x2="654" y2="450" stroke="#555555" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="684" y="400" width="86" height="86" rx="4" fill="#d9e3f5" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="672" y="412" width="86" height="86" rx="4" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="672.0" y="412.0" width="43.0" height="43.0" fill="#d7e2f6" stroke="#c3cadb" stroke-width="1"/><rect x="715.0" y="412.0" width="43.0" height="43.0" fill="#bccde9" stroke="#c3cadb" stroke-width="1"/><rect x="672.0" y="455.0" width="43.0" height="43.0" fill="#9db5dc" stroke="#c3cadb" stroke-width="1"/><rect x="715.0" y="455.0" width="43.0" height="43.0" fill="#d7e2f6" stroke="#c3cadb" stroke-width="1"/>
+<rect x="672" y="412" width="86" height="86" rx="4" fill="none" stroke="#1f1f1f" stroke-width="3"/>
+<text x="724" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Convolution</text>
+<line x1="776" y1="450" x2="810" y2="450" stroke="#555555" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="824" y="363" width="46" height="174" rx="5" fill="none" stroke="#1f1f1f" stroke-width="3"/>
+<rect x="828" y="367.0" width="38" height="22.0" rx="2" fill="#dbe4f6" stroke="#9aa7c2" stroke-width="1"/>
+<rect x="828" y="391.0" width="38" height="22.0" rx="2" fill="#c2d1ee" stroke="#9aa7c2" stroke-width="1"/>
+<rect x="828" y="415.0" width="38" height="22.0" rx="2" fill="#a6bae2" stroke="#9aa7c2" stroke-width="1"/>
+<rect x="828" y="439.0" width="38" height="22.0" rx="2" fill="#8ea6d6" stroke="#9aa7c2" stroke-width="1"/>
+<rect x="828" y="463.0" width="38" height="22.0" rx="2" fill="#dbe4f6" stroke="#9aa7c2" stroke-width="1"/>
+<rect x="828" y="487.0" width="38" height="22.0" rx="2" fill="#c2d1ee" stroke="#9aa7c2" stroke-width="1"/>
+<rect x="828" y="511.0" width="38" height="22.0" rx="2" fill="#a6bae2" stroke="#9aa7c2" stroke-width="1"/>
+<text x="847.0" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Flatten</text>
+<line x1="880" y1="450" x2="912" y2="450" stroke="#555555" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="944" y1="360" x2="1024" y2="420" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="360" x2="1024" y2="480" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="420" x2="1024" y2="420" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="420" x2="1024" y2="480" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="480" x2="1024" y2="420" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="480" x2="1024" y2="480" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="540" x2="1024" y2="420" stroke="#aab3c7" stroke-width="2"/>
+<line x1="944" y1="540" x2="1024" y2="480" stroke="#aab3c7" stroke-width="2"/>
+<line x1="1024" y1="420" x2="1108" y2="420" stroke="#aab3c7" stroke-width="2"/>
+<line x1="1024" y1="420" x2="1108" y2="480" stroke="#aab3c7" stroke-width="2"/>
+<line x1="1024" y1="480" x2="1108" y2="420" stroke="#aab3c7" stroke-width="2"/>
+<line x1="1024" y1="480" x2="1108" y2="480" stroke="#aab3c7" stroke-width="2"/>
+<circle cx="944" cy="360" r="11" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<circle cx="944" cy="420" r="11" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<circle cx="944" cy="480" r="11" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<circle cx="944" cy="540" r="11" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<circle cx="1024" cy="420" r="13" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<circle cx="1024" cy="480" r="13" fill="#ffffff" stroke="#1f1f1f" stroke-width="3"/>
+<circle cx="1108" cy="420" r="12" fill="#4f6fe0" stroke="#1f1f1f" stroke-width="2.5"/>
+<circle cx="1108" cy="480" r="12" fill="#4f6fe0" stroke="#1f1f1f" stroke-width="2.5"/>
+<text x="984" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Dense</text>
+<text x="1108" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1.5" fill="#444444">Output</text>
 </svg>

@@ -73,7 +73,7 @@ export const site = {
         meta: 'Open source, 2026',
         centered: true,
         image: './projects/nanojax.svg',
-        imageAlt: 'A multi-layer neural network diagram',
+        imageAlt: 'A convolutional neural network diagram with convolution, pooling, and dense layers',
         description:
           'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
       },

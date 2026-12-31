@@ -346,7 +346,7 @@ img {
 }
 
 .project-venue {
-  color: #a3231f;
+  color: var(--ink-soft);
   font-weight: 500;
 }
 
