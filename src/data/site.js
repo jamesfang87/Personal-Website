@@ -69,12 +69,12 @@ export const site = {
     intro: '',
     // Add posts here. An optional href turns the title into a link.
     posts: [
-      // {
-      //   date: 'Mar 2026',
-      //   title: 'Post title',
-      //   summary: 'A short summary of the post.',
-      //   href: './posts/my-post.html',
-      // },
+      {
+        date: 'Dec 2026',
+        title: '2027',
+        summary: 'A short summary of the post.',
+        href: './posts/my-post.html',
+      },
     ],
   },
 
@@ -87,8 +87,8 @@ export const site = {
         title: 'Phi: A Programming Language Built Around Mutable Value Semantics',
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
         centered: true,
-        image: './projects/phi.svg',
-        imageAlt: 'A black-and-white point-cloud phi glyph',
+        image: './projects/phi.png',
+        imageAlt: 'Editorial collage of Phi code snippets surrounding a large phi glyph',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety through mutable value semantics.',
         releases: [
