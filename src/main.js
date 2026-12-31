@@ -30,9 +30,7 @@ function renderHero() {
     <section class="hero" id="about" aria-labelledby="hero-name">
       <div class="container hero-inner">
         <div class="hero-photo">
-          <img class="hero-photo-bg" src="${esc(hero.photo)}" alt="" aria-hidden="true" data-photo />
           <img
-            class="hero-photo-img"
             src="${esc(hero.photo)}"
             alt="${esc(hero.photoAlt)}"
             width="400"
