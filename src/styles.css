@@ -429,8 +429,19 @@ body[data-project="placard"] .site-header .container {
   display: grid;
   grid-template-columns: minmax(0, 400px) minmax(0, 480px);
   justify-content: space-between;
-  align-items: start;
+  align-items: stretch;
   gap: 56px;
+}
+
+.paper-hero--split .paper-copy {
+  display: flex;
+  flex-direction: column;
+  padding-right: 10px;
+}
+
+.paper-hero--split .paper-lead {
+  margin-top: auto;
+  padding-top: 18px;
 }
 
 .paper-visual {
@@ -1065,6 +1076,10 @@ body[data-project="placard"] .site-header .container {
   .paper-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 30px;
+  }
+
+  .paper-hero--split .paper-copy {
+    padding-right: 0;
   }
 
   .paper-visual {
