@@ -376,6 +376,17 @@ img {
   max-width: calc(916px + var(--pad) * 2);
 }
 
+.paper-hero--split .paper-title {
+  max-width: none;
+  text-wrap: wrap;
+}
+
+.paper-hero--split .paper-lead {
+  max-width: none;
+  text-align: justify;
+  hyphens: auto;
+}
+
 .paper-grid {
   display: grid;
   grid-template-columns: minmax(0, 420px) minmax(0, 440px);
