@@ -345,11 +345,6 @@ img {
   line-height: 1.6;
 }
 
-.project-venue {
-  color: var(--ink-soft);
-  font-weight: 500;
-}
-
 .project-link {
   color: #6a76a8;
   text-decoration: underline;

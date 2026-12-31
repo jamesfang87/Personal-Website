@@ -123,7 +123,6 @@ function renderProjects() {
                 <h3 class="project-name"><a href="./${esc(item.slug)}.html">${esc(item.title)}</a></h3>
                 <p class="project-desc">${esc(item.description)}</p>
                 <p class="project-meta">
-                  <span class="project-venue">${esc(item.meta)}</span>
                   <a class="project-link" href="./${esc(item.slug)}.html">[project page]</a>
                   <a class="project-link" href="${esc(item.repo)}" target="_blank" rel="noopener noreferrer">[code]</a>
                 </p>

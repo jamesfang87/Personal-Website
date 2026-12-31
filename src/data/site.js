@@ -58,7 +58,6 @@ export const site = {
         name: 'Phi',
         title: 'Phi: A Programming Language Built Around Mutable Value Semantics',
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
-        meta: 'Open source, 2026',
         centered: true,
         image: './projects/phi.svg',
         imageAlt: 'A black-and-white point-cloud phi glyph',
@@ -70,10 +69,9 @@ export const site = {
         name: 'NanoJAX',
         title: 'NanoJAX: A Lightweight Autodiff Library',
         repo: 'https://github.com/jamesfang87/NanoJAX',
-        meta: 'Open source, 2026',
         centered: true,
         image: './projects/nanojax.svg',
-        imageAlt: 'A convolutional neural network diagram with convolution, pooling, and dense layers',
+        imageAlt: 'VGG-16 style convolutional neural network architecture diagram',
         description:
           'NanoJAX is a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
       },
@@ -82,7 +80,6 @@ export const site = {
         name: 'Placard',
         title: 'Placard: An Open-Source Art Museum Trading Card Game',
         repo: 'https://github.com/jamesfang87/placard',
-        meta: 'Open source, 2026',
         imageAlt: 'A fanned hand of framed artworks from Placard',
         artworks: [
           { src: './art/the-kiss.jpg', frame: 'gold' },
