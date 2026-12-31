@@ -23,7 +23,7 @@ export const site = {
     firstName: 'Hongbo',
     lastName: 'Fang',
     statement:
-      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I am an undergraduate computer science student at UT Austin working with Joungbin An in the UT Austin Computer Vision Group. Previously, I worked on sign language recognition at the UT Arlington VLM Research Lab. My research interests are computer vision, embodied AI, and how machines can understand the physical world.',
+      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at UT Austin working with Joungbin An in the Computer Vision Group. Previously, I worked on sign language recognition at the UT Arlington VLM Research Lab. My research interests include computer vision, embodied AI, and world understanding.',
   },
 
   news: {
@@ -71,8 +71,8 @@ export const site = {
     posts: [
       {
         date: 'Dec 2026',
-        title: '2027',
-        summary: 'A short summary of the post.',
+        title: 'Hello 2027!',
+        summary: 'Happy new year!',
         href: './posts/my-post.html',
       },
     ],
@@ -88,7 +88,7 @@ export const site = {
         repo: 'https://github.com/jamesfang87/Phi-Programming-Lang',
         centered: true,
         image: './projects/phi.png',
-        imageAlt: 'Editorial collage of Phi code snippets surrounding a large phi glyph',
+        imageAlt: 'Editorial collage of Phi programs surrounding a large LaTeX-style phi glyph',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety through mutable value semantics.',
         releases: [
