@@ -5,14 +5,14 @@ import { escapeHtml as esc } from './lib/utils.js';
 import { icons } from './icons.js';
 
 function renderInlineLinks(text) {
-  return esc(text).replace(
-    /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g,
-    (match, label, href, bold) => {
-      if (bold !== undefined) return `<strong>${bold}</strong>`;
+  return esc(text)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, label, href) => {
       const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
       return `<a href="${safeHref}">${label}</a>`;
-    },
-  );
+    });
 }
 
 function renderHeader() {
@@ -123,6 +123,24 @@ function renderReleaseSummary(project) {
     </section>`;
 }
 
+function renderReadme(project) {
+  if (!project.readme) return '';
+  const blocks = (project.readme.blocks || [])
+    .map((block) => {
+      if (block.type === 'h') return `<h3>${renderInlineLinks(block.text)}</h3>`;
+      if (block.type === 'code') return `<pre><code>${esc(block.text)}</code></pre>`;
+      return `<p>${renderInlineLinks(block.text)}</p>`;
+    })
+    .join('');
+  return `
+    <section class="paper-readme" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <h2 class="paper-readme-title" id="overview-title">${esc(project.readme.title)}</h2>
+        <div class="paper-readme-body">${blocks}</div>
+      </div>
+    </section>`;
+}
+
 function renderResults(project) {
   if (!project.results?.image) return '';
   return `
@@ -175,6 +193,7 @@ function renderProject(project) {
             <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
         </section>
+        ${renderReadme(project)}
         ${renderResults(project)}
         ${renderAcknowledgements(project)}
         ${renderReleaseSummary(project)}

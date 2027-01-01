@@ -56,7 +56,7 @@ export const site = {
         title: 'UT Arlington VLM Research Lab',
         advisor: 'Advised by [Prof. Vassilis Athitsos](https://athitsos.utasites.cloud/)',
         description:
-          'At the VLM Lab, I led an undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning. You can read more about our work [here](./cool.html).'
+          'At the VLM Lab, I led a team to improve isolated sign language recognition (ISLR) using contrastive learning. You can read more about our work [here](./cool.html).'
       },
     ],
   },
@@ -94,6 +94,17 @@ export const site = {
         imageAlt: 'Black-and-white editorial collage of Phi math and algorithm programs surrounding a smaller italic LaTeX phi glyph filled with white code',
         description:
           'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety through mutable value semantics.',
+        readme: {
+          title: 'Overview',
+          blocks: [
+            { type: 'p', text: 'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety and data-race freedom through *mutable value semantics (MVS)*.' },
+            { type: 'p', text: 'In MVS, references are treated as **second-class objects** and cannot be stored. While this may sound overly-restrictive, this restriction allows us to completely elide lifetime annotations while preserving non-lexical lifetimes. In addition, it promotes the use of Data-Oriented Design, which greatly improves cache-locality and performance.' },
+            { type: 'h', text: '1. Getting Started' },
+            { type: 'p', text: 'Every Phi program begins with a `main` function:' },
+            { type: 'code', text: 'fun main() {\n    println("Hello, world!");\n}' },
+            { type: 'p', text: '`println` is a function that prints its argument, followed by a newline, to standard output.' },
+          ],
+        },
         releases: [
           {
             version: 'v0.1.0',
