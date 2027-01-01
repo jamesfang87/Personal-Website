@@ -144,7 +144,8 @@ function highlightCode(code, lang) {
   if (!isPhi && !isPython) return esc(code);
   const comment = isPhi ? '\\/\\/[^\\n]*|\\/\\*[\\s\\S]*?\\*\\/' : '#[^\\n]*';
   const tokenRe = new RegExp(
-    `${comment}|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\\b\\d[\\d_]*(?:\\.\\d+)?(?:_[A-Za-z0-9]+)?\\b|[A-Za-z_][A-Za-z0-9_]*`,
+    comment +
+      String.raw`|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\b\d[\d_]*(?:\.\d+)?(?:_[A-Za-z0-9]+)?\b|[A-Za-z_][A-Za-z0-9_]*`,
     'g',
   );
   let out = '';
