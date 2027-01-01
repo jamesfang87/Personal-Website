@@ -620,7 +620,7 @@ body[data-project="placard"] .site-header .container,
 
 .releases-hero {
   padding: clamp(40px, 6vw, 72px) 0 0;
-  text-align: center;
+  text-align: left;
 }
 
 .releases-container {
@@ -666,7 +666,7 @@ body[data-project="placard"] .site-header .container,
 
 .release-switcher {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 8px;
   margin: 24px 0 0;
