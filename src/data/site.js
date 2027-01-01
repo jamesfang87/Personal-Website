@@ -140,6 +140,21 @@ export const site = {
         imageAlt: 'VGG-16 style convolutional neural network architecture diagram',
         description:
           'NanoJAX is a lightweight tensor & machine learning library. It includes various tensor operations, neural network layers, optimizers, and dataset loaders.',
+        readme: {
+          title: 'Overview',
+          blocks: [
+            { type: 'h2', text: 'Introduction' },
+            { type: 'p', text: 'The syntax of NanoJAX is very similar compared to JAX:' },
+            { type: 'p', text: 'A differentiable function in NanoJAX is written as an ordinary function taking and returning a `nanojax.Tensor`. Take the cubic function f(x) = x^3 as a first example, implemented in Python as follows.' },
+            { type: 'code', text: 'def f(x):\n    return x * x * x;' },
+            { type: 'p', text: 'To get the derivative, we call `grad()` on `f` which returns a callable derivative. This derivative is computed through reverse-mode automatic differentiation.' },
+            { type: 'code', text: 'df = nanojax.grad(f);\ng = df(3.0);' },
+            { type: 'p', text: 'Here, it is important to note that the result of `grad(f)` is a new function `df` such that `df(x)` evaluates to df/dx(x) = 3x^2. When `f` accepts more than one argument, `grad(f)` differentiates with respect to the argument named by the parameter `argnum`, which can be an integer or a tuple of integers. By default, `argnum = 0`.' },
+            { type: 'p', text: 'When using `grad()`, there are a couple of restrictions on the function which can be inputted. The function must produce a scalar output (that is, it cannot have a rank greater than 0). The dtype of the Tensors being inputted must be floating point numbers.' },
+            { type: 'p', text: 'Like in JAX, `grad()` can also easily be nested to calculate higher order derivatives:' },
+            { type: 'code', text: 'ddf = grad(grad(f));\ng = df(3.0);' },
+          ],
+        },
         releases: [
           {
             version: 'v0.1.0',
