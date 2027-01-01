@@ -10,7 +10,7 @@ function renderHeader() {
     <header class="site-header">
       <div class="container header-inner">
         <div class="header-left">
-          <a class="site-title" href="./index.html">Home</a>
+          <a class="site-title is-current" href="./index.html" aria-current="page">Home</a>
           <a class="header-link" href="./blog.html">Blog</a>
           <a class="header-link" href="./about.html">About me</a>
         </div>
