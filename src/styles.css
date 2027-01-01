@@ -426,7 +426,7 @@ img {
 body[data-project="placard"] .site-header .container,
 .paper-hero--split .container,
 .paper-hero--split ~ .paper-releases .container {
-  max-width: calc(1000px + var(--pad) * 2);
+  max-width: calc(800px + var(--pad) * 2);
   padding-inline: var(--pad);
 }
 
@@ -707,18 +707,18 @@ body[data-project="placard"] .site-header .container,
 }
 
 .paper-releases .container {
-  max-width: calc(var(--container) + var(--pad) * 2);
+  max-width: calc(800px + var(--pad) * 2);
 }
 
 .paper-releases-head {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  padding-top: 20px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding-top: 24px;
   border-top: 1px solid var(--line);
-  margin-bottom: 0;
+  margin-bottom: 4px;
 }
 
 .paper-releases-title {
@@ -1248,7 +1248,7 @@ body[data-project="placard"] .site-header .container,
 }
 
 .paper-acknowledgements .container {
-  max-width: calc(var(--container) + var(--pad) * 2);
+  max-width: calc(800px + var(--pad) * 2);
 }
 
 .paper-acknowledgements-title {
@@ -1259,6 +1259,7 @@ body[data-project="placard"] .site-header .container,
   font-size: clamp(1.45rem, 2.2vw, 1.8rem);
   font-weight: 700;
   letter-spacing: -0.02em;
+  text-align: center;
   color: #333333;
 }
 
