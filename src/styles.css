@@ -424,7 +424,11 @@ img {
 }
 
 body[data-project="placard"] .site-header .container,
-.paper-hero--split .container,
+.paper-hero--split .container {
+  max-width: calc(var(--container) + var(--pad) * 2);
+  padding-inline: var(--pad);
+}
+
 .paper-hero--split ~ .paper-releases .container {
   max-width: calc(800px + var(--pad) * 2);
   padding-inline: var(--pad);
