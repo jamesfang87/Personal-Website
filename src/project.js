@@ -153,9 +153,18 @@ function renderAcknowledgements(project) {
     </section>`;
 }
 
+function renderTitle(project) {
+  let raw = project.title;
+  if (!raw.includes('**') && project.name && raw.startsWith(project.name)) {
+    raw = `**${project.name}**${raw.slice(project.name.length)}`;
+  }
+  return renderInlineLinks(raw);
+}
+
 function renderProject(project) {
-  const titleHtml = renderInlineLinks(project.title);
-  const titleClass = project.title.includes('**') ? 'paper-title paper-title--rich' : 'paper-title';
+  const richTitle = project.title.includes('**') || (project.name && project.title.startsWith(project.name));
+  const titleHtml = renderTitle(project);
+  const titleClass = richTitle ? 'paper-title paper-title--rich' : 'paper-title';
   if (project.centered) {
     return `
       ${renderHeader()}
