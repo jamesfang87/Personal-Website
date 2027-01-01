@@ -5,10 +5,14 @@ import { escapeHtml as esc } from './lib/utils.js';
 import { icons } from './icons.js';
 
 function renderInlineLinks(text) {
-  return esc(text).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, label, href) => {
-    const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
-    return `<a href="${safeHref}">${label}</a>`;
-  });
+  return esc(text).replace(
+    /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g,
+    (match, label, href, bold) => {
+      if (bold !== undefined) return `<strong>${bold}</strong>`;
+      const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
+      return `<a href="${safeHref}">${label}</a>`;
+    },
+  );
 }
 
 function renderHeader() {

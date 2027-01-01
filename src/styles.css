@@ -296,6 +296,7 @@ img {
 .research-desc {
   margin: 0;
   max-width: 80ch;
+  white-space: pre-line;
   font-size: 0.97rem;
   color: var(--ink-soft);
   text-wrap: pretty;

@@ -23,7 +23,7 @@ export const site = {
     firstName: 'Hongbo',
     lastName: 'Fang',
     statement:
-      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at UT Austin working with Joungbin An in the Computer Vision Group. Previously, I worked on sign language recognition at the UT Arlington VLM Research Lab. My research interests include computer vision, embodied AI, and world understanding.',
+      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at UT Austin working with Joungbin An in the Computer Vision Group. Previously, I worked on sign language translation at the UT Arlington VLM Research Lab. My research interests include computer vision, embodied AI, and world understanding.',
   },
 
   news: {
@@ -33,12 +33,8 @@ export const site = {
     // dots replaced by hyphens (v0.1.0 → #v0-1-0).
     items: [
       {
-        date: 'Mar 2026',
-        text: 'Phi v0.1.0 is out: a programming language built around mutable value semantics. Read the [release notes](./releases.html?project=phi#v0-1-0) for details.',
-      },
-      {
-        date: 'Feb 2026',
-        text: 'Released NanoJAX v0.1.0, a lightweight autodiff library with tensors, neural networks, and optimizers. See the [release notes](./releases.html?project=nanojax#v0-1-0).',
+        date: 'Oct 2026',
+        text: 'The first release of Phi, a modern programming language built around mutable value semantics, is here! Read the [release notes](./releases.html?project=phi#v0-1-0) for more details.',
       },
     ],
   },
@@ -49,11 +45,11 @@ export const site = {
       {
         title: 'UT Austin Computer Vision Group',
         description:
-          'I am currently working with Joungbin An on cross-view understanding for egocentric and exocentric videos.',
+          'Advisor: Joungbin An\n I am currently working on cross-view understanding for egocentric and exocentric videos.',
       },
       {
         title: 'UT Arlington VLM Research Lab',
-        description: 'In the VLM Research Lab at UT Arlington, I led a undergrad research team under the supervision of Prof. Vassilis Athitsos to advance isolated sign language recognition (ISLR) using contrastive learning.',
+        description: 'Advisor: Prof. Vassilis Athitsos\nAt the VLM Lab, I led a undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning.',
       },
     ],
   },
@@ -104,7 +100,7 @@ export const site = {
         ],
         // Shown at the bottom of the Phi page. Inline links: [label](https://...).
         acknowledgements: [
-          // 'Thanks to ...',
+          'J.F. would like to express his gratitude to **Phi**ona Bui, whom this language is named after.',
         ],
       },
       {
