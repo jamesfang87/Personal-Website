@@ -620,7 +620,7 @@ body[data-project="placard"] .site-header .container,
 
 .releases-hero {
   padding: clamp(40px, 6vw, 72px) 0 0;
-  text-align: center;
+  text-align: left;
 }
 
 .releases-container {
@@ -666,7 +666,7 @@ body[data-project="placard"] .site-header .container,
 
 .release-switcher {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 8px;
   margin: 24px 0 0;
@@ -712,10 +712,11 @@ body[data-project="placard"] .site-header .container,
 
 .paper-releases-head {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 6px;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: left;
+  gap: 8px 20px;
   padding-top: 24px;
   border-top: 1px solid var(--line);
   margin-bottom: 4px;
@@ -1259,7 +1260,7 @@ body[data-project="placard"] .site-header .container,
   font-size: clamp(1.45rem, 2.2vw, 1.8rem);
   font-weight: 700;
   letter-spacing: -0.02em;
-  text-align: center;
+  text-align: left;
   color: #333333;
 }
 
