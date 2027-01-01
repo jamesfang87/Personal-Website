@@ -152,7 +152,7 @@ export const site = {
             { type: 'p', text: 'Here, it is important to note that the result of `grad(f)` is a new function `df` such that `df(x)` evaluates to df/dx(x) = 3x^2. When `f` accepts more than one argument, `grad(f)` differentiates with respect to the argument named by the parameter `argnum`, which can be an integer or a tuple of integers. By default, `argnum = 0`.' },
             { type: 'p', text: 'When using `grad()`, there are a couple of restrictions on the function which can be inputted. The function must produce a scalar output (that is, it cannot have a rank greater than 0). The dtype of the Tensors being inputted must be floating point numbers.' },
             { type: 'p', text: 'Like in JAX, `grad()` can also easily be nested to calculate higher order derivatives:' },
-            { type: 'code', text: 'ddf = grad(grad(f));\ng = df(3.0);' },
+            { type: 'code', text: 'ddf = grad(grad(f));\ng = ddf(3.0);' },
           ],
         },
         releases: [
