@@ -154,9 +154,10 @@ export const site = {
             version: 'v0.1.0',
             date: 'Dec 2026',
             title: 'Initial release',
-            notes: [
-              'First public release of NanoJAX.',
-              'Includes a lightweight autodiff library, plus tensors, neural networks, optimizers, and dataset loaders.',
+            body: [
+              "I've recently been working on another project called NanoJAX. NanoJAX is a lightweight tensor & ML library written in C++ and Python. It offers a familiar API similar to Google's JAX, and supports higher-order derivatives and multi-argument functions.",
+              'Well how does it perform? In terms of correctness, gradients calculated with NanoJAX are within 1.2e-06 of gradients calculated with JAX. In terms of performance, nj.Tensor operations are just as fast as Numpy, and on my machine, NanoJAX trains a CNN on the MNIST dataset in about 0.8x the time of PyTorch (for CPU)!',
+              'Check it out [here](https://github.com/jamesfang87/NanoJAX)!',
             ],
           },
         ],
