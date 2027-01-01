@@ -67,6 +67,13 @@ export const site = {
     title: 'About me',
     // Add paragraphs here to fill in the About me page.
     paragraphs: ['Hi! My name is James and I\'m a CS undergrad at UT interested in AI/ML and programming languages. In my free time, I enjoy playing the violin and conducting. I also like traveling and taking many pictures along the way (although my photography skills are questionable). If you have similar interests, please reach out- I would love to talk!'],
+    video: {
+      id: 'Bi4JdVadD9E',
+      kicker: 'Solo violin',
+      title: 'Ysaÿe — Sonata for Solo Violin No. 2 (“Obsession”)',
+      poster: './music-ysaye.jpg',
+      posterAlt: 'Hongbo playing Ysaÿe’s Sonata for Solo Violin No. 2',
+    },
   },
 
   blog: {
@@ -343,7 +350,7 @@ export const site = {
         technicalReport: true,
         centered: true,
         description:
-          'Summary: We align pose features with text descriptions of their motion through contrastive learning and tell visually similar signs apart with sign-identity based margins!',
+          'Summary: We align pose features with text descriptions of their motion through contrastive learning and tell visually similar signs apart with sign-identity based margins.',
         results: {
           image: './research/pareto_frontier.svg',
           imageAlt: 'Pareto frontier plot comparing ISLR methods on ASL Citizen',
