@@ -223,7 +223,7 @@ img {
 .hero-statement {
   margin: 0;
   max-width: 58ch;
-  font-size: clamp(0.94rem, 1.15vw, 0.99rem);
+  font-size: 1rem;
   line-height: 1.68;
   color: var(--ink-soft);
   text-wrap: pretty;
@@ -287,7 +287,7 @@ img {
 }
 
 .news-text {
-  font-size: 0.97rem;
+  font-size: 1rem;
   color: var(--ink-soft);
 }
 
@@ -325,7 +325,7 @@ img {
 .research-desc {
   margin: 0;
   max-width: 80ch;
-  font-size: 0.97rem;
+  font-size: 1rem;
   color: var(--ink-soft);
   text-wrap: pretty;
 }
@@ -391,7 +391,7 @@ img {
 
 .project-desc {
   margin: 0 0 14px;
-  font-size: 0.94rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: var(--ink-soft);
   text-wrap: pretty;
@@ -403,7 +403,7 @@ img {
   align-items: baseline;
   gap: 0 8px;
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.6;
 }
 
