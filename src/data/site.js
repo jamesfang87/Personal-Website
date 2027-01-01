@@ -232,12 +232,8 @@ export const site = {
                                       "type": "h3",
                                       "text": "Correctness / Metrics"
                             },
-                            {
-                                      "type": "figure",
-                                      "src": "./research/nanojax-correctness.png",
-                                      "alt": "Grouped bar chart comparing NanoJAX and PyTorch correctness metrics across five models",
-                                      "caption": "Figure 3: Correctness metrics (log scale). MLP, CNN, LayerNorm/GELU MLP, and Transformer report accuracy (higher is better); MLP Autoencoder reports reconstruction loss (lower is better)."
-                            },
+                                                                    {"type": "figure", "src": "./research/nanojax-accuracy.png", "alt": "Grouped bar chart comparing NanoJAX and PyTorch accuracy across four models", "caption": "Figure 3: Accuracy (%) on MLP, CNN, LayerNorm/GELU MLP, and Transformer (higher is better)."},
+                                        {"type": "figure", "src": "./research/nanojax-reconstruction.png", "alt": "Grouped bar chart comparing NanoJAX and PyTorch reconstruction loss for the MLP Autoencoder", "caption": "Figure 4: Reconstruction loss for the MLP Autoencoder (lower is better)."},
                             {
                                       "type": "h3",
                                       "text": "Environment details"
@@ -348,7 +344,7 @@ export const site = {
         technicalReport: true,
         centered: true,
         description:
-          'We use contrastive learning to align pose features with corresponding text descriptions of their motion, while improving separation of visually similar signs with sign-identity based margins',
+          'Summary: We use contrastive learning to align pose features with corresponding text descriptions of their motion, while improving separation of visually similar signs with sign-identity based margins',
         results: {
           image: './research/pareto_frontier.svg',
           imageAlt: 'Pareto frontier plot comparing ISLR methods on ASL Citizen',
