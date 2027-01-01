@@ -620,11 +620,11 @@ body[data-project="placard"] .site-header .container,
 
 .releases-hero {
   padding: clamp(40px, 6vw, 72px) 0 0;
-  text-align: left;
+  text-align: center;
 }
 
 .releases-container {
-  max-width: calc(var(--container) + var(--pad) * 2);
+  max-width: calc(800px + var(--pad) * 2);
 }
 
 .releases-eyebrow {
@@ -666,7 +666,7 @@ body[data-project="placard"] .site-header .container,
 
 .release-switcher {
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 8px;
   margin: 24px 0 0;
