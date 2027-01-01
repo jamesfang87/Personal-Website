@@ -123,6 +123,53 @@ function renderReleaseSummary(project) {
     </section>`;
 }
 
+const PHI_KEYWORDS = new Set([
+  'fun', 'let', 'mut', 'while', 'if', 'else', 'return', 'for', 'in', 'struct', 'enum',
+  'impl', 'trait', 'public', 'with', 'module', 'import', 'match', 'self', 'true', 'false',
+  'any', 'iso', 'new', 'type', 'dyn',
+]);
+const PHI_TYPES = new Set([
+  'i8', 'i16', 'i32', 'i64', 'u8', 'u16', 'u32', 'u64', 'f32', 'f64', 'bool', 'char', 'str',
+  'String', 'Array', 'Option', 'Result', 'Self', 'Tuple',
+]);
+const PY_KEYWORDS = new Set([
+  'def', 'return', 'import', 'from', 'as', 'if', 'else', 'elif', 'for', 'in', 'while', 'class',
+  'lambda', 'and', 'or', 'not', 'pass', 'with', 'yield', 'try', 'except', 'finally', 'raise',
+  'is', 'assert', 'async', 'await', 'del', 'break', 'continue', 'global', 'nonlocal',
+]);
+
+function highlightCode(code, lang) {
+  const isPhi = lang === 'phi';
+  const isPython = lang === 'python' || lang === 'py';
+  if (!isPhi && !isPython) return esc(code);
+  const comment = isPhi ? '\\/\\/[^\\n]*|\\/\\*[\\s\\S]*?\\*\\/' : '#[^\\n]*';
+  const tokenRe = new RegExp(
+    `${comment}|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\\b\\d[\\d_]*(?:\\.\\d+)?(?:_[A-Za-z0-9]+)?\\b|[A-Za-z_][A-Za-z0-9_]*`,
+    'g',
+  );
+  let out = '';
+  let last = 0;
+  let match;
+  while ((match = tokenRe.exec(code))) {
+    out += esc(code.slice(last, match.index));
+    const tok = match[0];
+    let cls = '';
+    if (tok.startsWith('//') || tok.startsWith('/*') || tok.startsWith('#')) cls = 'tok-com';
+    else if (tok.startsWith('"') || tok.startsWith("'")) cls = 'tok-str';
+    else if (/^\d/.test(tok)) cls = 'tok-num';
+    else if (isPhi && PHI_KEYWORDS.has(tok)) cls = 'tok-kw';
+    else if (isPython && PY_KEYWORDS.has(tok)) cls = 'tok-kw';
+    else if (isPhi && (PHI_TYPES.has(tok) || /^[A-Z]/.test(tok))) cls = 'tok-type';
+    else if (isPython && (tok === 'True' || tok === 'False' || tok === 'None')) cls = 'tok-kw';
+    else if (isPython && /^[A-Z]/.test(tok)) cls = 'tok-type';
+    else if (isPython && tok === 'nanojax') cls = 'tok-type';
+    out += cls ? `<span class="${cls}">${esc(tok)}</span>` : esc(tok);
+    last = tokenRe.lastIndex;
+  }
+  out += esc(code.slice(last));
+  return out;
+}
+
 function renderReadme(project) {
   if (!project.readme) return '';
   const blocks = (project.readme.blocks || [])
@@ -134,7 +181,10 @@ function renderReadme(project) {
         return `<h3 id="${slugify(block.text)}">${renderInlineLinks(block.text)}</h3>`;
       }
       if (block.type === 'h') return `<h3>${renderInlineLinks(block.text)}</h3>`;
-      if (block.type === 'code') return `<pre><code>${esc(block.text)}</code></pre>`;
+      if (block.type === 'code') {
+        const lang = block.lang || (project.slug === 'nanojax' ? 'python' : '');
+        return `<pre><code>${highlightCode(block.text, lang)}</code></pre>`;
+      }
       if (block.type === 'ul' || block.type === 'ol') {
         const tag = block.type;
         return `<${tag}>${(block.items || []).map((item) => `<li>${renderInlineLinks(item)}</li>`).join('')}</${tag}>`;

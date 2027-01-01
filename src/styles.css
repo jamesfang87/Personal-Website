@@ -1186,6 +1186,29 @@ body[data-project="placard"] .site-header .container,
   overflow-x: auto;
 }
 
+.paper-readme-body pre code .tok-kw {
+  color: #2547c9;
+  font-weight: 600;
+}
+
+.paper-readme-body pre code .tok-type {
+  color: #0f7a7a;
+}
+
+.paper-readme-body pre code .tok-str {
+  color: #b45309;
+}
+
+.paper-readme-body pre code .tok-num {
+  color: #c2410c;
+  font-weight: 500;
+}
+
+.paper-readme-body pre code .tok-com {
+  color: #8a8a8a;
+  font-style: italic;
+}
+
 .paper-readme-body pre code {
   display: block;
   padding: 0;

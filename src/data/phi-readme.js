@@ -10,6 +10,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun main() {\n    println(\"Hello, world!\");\n}"
   },
   {
@@ -26,6 +27,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "",
     "text": "phi new [project_name] // creates a new project with the given name under the current directory\nphi init               // creates a new project in the current directory with its name"
   },
   {
@@ -34,6 +36,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "",
     "text": "phi run   // compiles and runs the executable\nphi build // compiles and generates an executable w/o running\nphi check // just checks source code w/o generating an executable"
   },
   {
@@ -46,6 +49,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "// a line comment, runs to the end of the line\n\n/*\n   a block comment,\n   which may span multiple lines\n   /* and may nest */\n*/"
   },
   {
@@ -62,6 +66,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "42          // i32 by default\n42_i64      // explicit suffix\n3.14        // f64 by default\n3.14_f32    // explicit suffix\n1_000_000   // underscores may separate digits for readability\ntrue, false // bool\n'a'         // char\n\"hello\"     // str"
   },
   {
@@ -74,6 +79,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun main() {\n    let foo = 0;               // immutable integer\n    let mut bar = 1;           // mutable integer\n    let mut phi: f64 = 1.618;  // mutable, with an explicit type annotation\n}"
   },
   {
@@ -131,6 +137,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let a = String::from(\"hi\");\nlet b = a;      // moves; `a` is no longer usable\n// println(a);  // compile error: use of moved value\nprintln(b);     // fine"
   },
   {
@@ -139,6 +146,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "impl TempFile with Drop {\n    fun drop(self) {\n        fs::remove(self.path);\n    }\n}"
   },
   {
@@ -151,6 +159,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun foo() {\n\n}"
   },
   {
@@ -159,6 +168,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun add(x: i32, y: i32) -> i32 {\n    return x + y;\n}"
   },
   {
@@ -171,6 +181,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun print_both(x: &String, y: &String) {\n    println(x);\n    println(y);\n}"
   },
   {
@@ -179,6 +190,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun append_bang(x: &mut String) {\n    x.push('!');\n}"
   },
   {
@@ -187,6 +199,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun framed(base: String) -> String {\n    base + \"!\"                 // base may escape into the result — it's ours\n                               // note that we do not have to use return,\n                               // we can just write the return value without a semicolon on the last line\n}\n\nlet title = framed(greeting);  // greeting is gone now (String isn't trivial)"
   },
   {
@@ -199,6 +212,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let add = |x: i32, y: i32| -> i32 { x + y };\nlet double = |x| x * 2;      // parameter and return types are inferred when omitted\nlet answer = || 42;          // no parameters"
   },
   {
@@ -207,6 +221,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let doubled = xs.map(|x| x * 2);"
   },
   {
@@ -219,6 +234,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun apply_twice(f: fun(i32) -> i32, x: i32) -> i32 {\n    return f(f(x));\n}\n\napply_twice(|x| x + 1, 5);"
   },
   {
@@ -254,6 +270,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun main() {\n    let x = ...;\n    let mut y = &mut x;  // as long as y lives, x cannot be read, destroyed, or mutated\n                         // if y had instead been an immutable projection (&x),\n                         // x could still be read elsewhere, just not mutated\n}"
   },
   {
@@ -266,6 +283,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let mut point = Point { x: 1, y: 2 };\n\nwith px = &mut point.x, py = &mut point.y {\n    px += 1;\n    py += 1;\n}\n// px and py go out of scope here, unconditionally"
   },
   {
@@ -282,6 +300,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "// `any` lets the function's result mode — &T, &mut T, or a move —\n// be decided by how the function is used at the call site\nfun min(x: any i32, y: any i32) -> any i32 {\n    return if x < y { x } else { y };\n}\n\n// parameters and their projection mode can also be pinned down explicitly\nfun min(x: &mut i32, y: &mut i32) -> &mut i32 {\n    return if x < y { &mut x } else { &mut y };\n}"
   },
   {
@@ -315,6 +334,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let mut i = 0;\nwhile i < 5 {\n    i = i + 1;\n}"
   },
   {
@@ -323,6 +343,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let mut sum = 0;\nfor i in 0..5 {\n    sum += i;\n}"
   },
   {
@@ -331,6 +352,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "for x in &a {\n    // x is an immutable projection of each element; a is untouched afterward\n}\n\nfor x in &mut a {\n    // x is a mutable projection of each element\n}\n\nfor x in a {\n    // the loop consumes a; each x is owned\n}"
   },
   {
@@ -339,6 +361,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "if x < 5 {\n    println(\"less than 5\");\n}"
   },
   {
@@ -347,6 +370,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let label = if x < 5 { \"small\" } else { \"large\" };"
   },
   {
@@ -363,6 +387,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "if let .some(n) = lookup(key) {\n    println(n);\n} else {\n    println(\"missing\");\n}"
   },
   {
@@ -371,6 +396,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "while let .some(line) = reader.next_line() {\n    process(line);\n}"
   },
   {
@@ -379,6 +405,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let .some(n) = lookup(key) else {\n    // handle the error case\n}\nfoo(n) // we have extracted n and can use it after"
   },
   {
@@ -391,6 +418,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "struct Vector2D {\n    public x: f64,\n    public y: f64,\n}"
   },
   {
@@ -399,6 +427,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let force = Vector2D { x: 1.0, y: 1.0 };"
   },
   {
@@ -407,6 +436,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "force.x;                   // field access\nforce.dot(other_force);    // method call"
   },
   {
@@ -419,6 +449,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "impl Vector2D {\n    public fun new(x: f64, y: f64) -> Vector2D {\n        // Vector2D::new(x, y) must be used instead of a struct literal to initialize\n        // a Vector2D outside of the struct if either x or y were private.\n        return Vector2D { x: x, y: y };\n    }\n\n    public fun normalized(&self) -> Vector2D {\n        let m = self.length();\n        return Vector2D { x: self.x / m, y: self.y / m };\n    }\n}"
   },
   {
@@ -427,6 +458,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "impl Vector2D with Comparable {\n    fun less_than(&self, other: &Self) -> bool {\n        return self.length() < other.length();\n    }\n}"
   },
   {
@@ -439,6 +471,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "struct Pair {\n    public first: String,\n    public second: String,\n}\n\nimpl Pair {\n    public fun longer(&self) -> &String {\n        return if self.first.len() > self.second.len() { &self.first } else { &self.second };\n    }\n}"
   },
   {
@@ -455,6 +488,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "struct Rectangle {\n    public l: f64,\n    public w: f64,\n}\n\nenum Shape {\n    rectangle: Rectangle,\n    circle: f64,\n    square: { l: f64 },\n    parallelogram: (f64, f64),\n}\n\nimpl Shape {\n    fun perimeter(&self) -> f64 {\n        return match self {\n            .rectangle(rect)       => 2.0 * (rect.l + rect.w),\n            .circle(r)             => 2.0 * 3.14 * r,\n            .square { l }          => 4.0 * l,\n            .parallelogram((b, h)) => 2.0 * (b + h),\n        };\n    }\n}\n\nfun print_name(shape: &Shape) {\n    match shape {\n        .rectangle     => println(\"rectangle\"),\n        .circle        => println(\"circle\"),\n        .square        => println(\"square\"),\n        .parallelogram => println(\"parallelogram\"),\n    };\n}\n\nfun main() {\n    let rect          = .rectangle(.{ l: 4.0, w: 6.0 });\n    let circle        = .circle(1.24);\n    let square        = .square { l: 4.0 };\n    let parallelogram = .parallelogram((1.0, 1.0));\n}"
   },
   {
@@ -504,6 +538,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let s = Shape.circle(1.24);\nlet s = math::Shape.circle(1.24);   // `::` walks modules, `.` reaches a member"
   },
   {
@@ -512,6 +547,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "enum Color { red, green, blue }\n\nlet c = Color.red;"
   },
   {
@@ -524,6 +560,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": ".circle(r)                 // r: f64\n.rectangle(rect)           // rect: Rectangle\n.parallelogram((b, h))     // a tuple pattern inside the single payload slot\n.square { l }              // `{ l: inner }` to destructure further\n.nothing                   // no payload"
   },
   {
@@ -544,6 +581,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "trait Comparable {\n    fun less_than(&self, other: &Self) -> bool;\n}"
   },
   {
@@ -552,6 +590,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "impl Vector2D with Comparable {\n    fun less_than(&self, other: &Self) -> bool {\n        return self.length() < other.length();\n    }\n}"
   },
   {
@@ -564,6 +603,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun largest<T: Comparable>(a: T, b: T) -> T {\n    return if b.less_than(&a) { b } else { a };\n}"
   },
   {
@@ -572,6 +612,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun describe<T: Comparable + Display>(value: T) { ... }"
   },
   {
@@ -588,6 +629,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "trait Container {\n    type Item;\n    fun get(&self) -> Self::Item;\n}\n\nimpl Vector2D with Container {\n    type Item = f64;\n    fun get(&self) -> f64 { return self.length(); }\n}"
   },
   {
@@ -596,6 +638,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "trait Add<Rhs> {\n    type Output = Self;\n    fun add(&self, other: &Rhs) -> Self::Output;\n}"
   },
   {
@@ -608,6 +651,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun render_all(shapes: &Array<dyn Shape>) {\n    for shape in shapes {\n        println(shape.perimeter());\n    }\n}"
   },
   {
@@ -620,6 +664,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "trait Add<Rhs> {\n    type Output = Self;\n    fun add(&self, other: &Rhs) -> Self::Output;\n}\n\nimpl Vector2D with Add<Vector2D> {\n    fun add(&self, other: &Self) -> Self {\n        return Vector2D { x: self.x + other.x, y: self.y + other.y }\n    }\n}"
   },
   {
@@ -628,6 +673,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "for value in &vector {\n    println(value);\n}"
   },
   {
@@ -636,6 +682,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "trait Index<K, V> {\n    fun index(&self, key: K) -> &V;\n}\n\ntrait IndexSet<K, V> {\n    fun index_set(&mut self, key: K, value: V);\n}"
   },
   {
@@ -648,6 +695,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "enum Option<T> {\n    some: T,\n    none,\n}\n\nenum Result<T, E> {\n    ok: T,\n    err: E,\n}"
   },
   {
@@ -656,6 +704,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "fun read_config(path: &str) -> Result<Config, IoError> {\n    let text = fs::read_to_string(path)?;\n    return parse_config(&text);\n}"
   },
   {
@@ -672,6 +721,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "match read_config(\"phi.toml\") {\n    .ok(cfg)  => start(cfg),\n    .err(err) => println(\"couldn't start: \" + err.message()),\n};"
   },
   {
@@ -684,6 +734,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "module math;"
   },
   {
@@ -692,6 +743,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "module math::vector;"
   },
   {
@@ -700,6 +752,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "module math;\n\npublic struct Vector2D {\n    public x: f64,\n    public y: f64,\n}"
   },
   {
@@ -712,6 +765,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "import math::Vector2D;      // a single item\nimport math::*;              // everything public in the module\nimport math::vector::Line;    // a nested module path\n\nfun main() {\n    let v = Vector2D { x: 1.0, y: 1.0 };\n}"
   },
   {
@@ -728,6 +782,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "struct Box<T> {\n    inner: iso T,\n}"
   },
   {
@@ -736,6 +791,7 @@ export const phiReadme = [
   },
   {
     "type": "code",
+    "lang": "phi",
     "text": "let box = Box<i32> { inner: new 67 };"
   }
 ];
