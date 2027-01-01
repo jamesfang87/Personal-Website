@@ -23,7 +23,7 @@ export const site = {
     firstName: 'Hongbo',
     lastName: 'Fang',
     statement:
-      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at UT Austin working with [Joungbin An](https://sites.google.com/view/joungbinan/) in the UT Austin Computer Vision Group. Previously, I worked on sign language translation at the [UT Arlington VLM Research Lab](https://crystal.uta.edu/~athitsos/vlm/). My research interests include computer vision, embodied AI, and world understanding.',
+      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at [UT Austin](https://www.cs.utexas.edu/) working with [Joungbin An](https://sites.google.com/view/joungbinan/) in the UT Austin Computer Vision Group. Previously, I worked on sign language translation at the [UT Arlington VLM Research Lab](https://crystal.uta.edu/~athitsos/vlm/). My research interests include computer vision, embodied AI, and world understanding.',
   },
 
   news: {
@@ -48,13 +48,13 @@ export const site = {
     items: [
       {
         title: 'UT Austin Computer Vision Group',
-        advisor: 'Advisor: [Joungbin An](https://sites.google.com/view/joungbinan/)',
+        advisor: 'Advised by [Joungbin An](https://sites.google.com/view/joungbinan/)',
         description:
           'I am currently working on cross-view understanding for egocentric and exocentric videos.',
       },
       {
         title: 'UT Arlington VLM Research Lab',
-        advisor: 'Advisor: [Prof. Vassilis Athitsos](https://athitsos.utasites.cloud/)',
+        advisor: 'Advised by [Prof. Vassilis Athitsos](https://athitsos.utasites.cloud/)',
         description:
           'At the VLM Lab, I led an undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning. You can read more about our work [here](./cool.html).'
       },
@@ -64,7 +64,7 @@ export const site = {
   about: {
     title: 'About me',
     // Add paragraphs here to fill in the About me page.
-    paragraphs: [],
+    paragraphs: ['Hi! My name is James and I\'m a CS undergrad at UT interested in AI/ML and programming languages. n my free time, I enjoy playing the violin and conducting. I also like traveling and taking many pictures along the way (although my photography skills are questionable). If you have similar interests, please reach out- I would love to talk!'],
   },
 
   blog: {
