@@ -97,7 +97,7 @@ export const site = {
         releases: [
           {
             version: 'v0.1.0',
-            date: 'Mar 2026',
+            date: 'Oct 2026',
             title: 'Initial release',
             notes: [
               'First public release of Phi, a modern programming language inspired by Hylo and Rust.',
@@ -123,7 +123,7 @@ export const site = {
         releases: [
           {
             version: 'v0.1.0',
-            date: 'Feb 2026',
+            date: 'Dec 2026',
             title: 'Initial release',
             notes: [
               'First public release of NanoJAX.',
