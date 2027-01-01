@@ -69,7 +69,6 @@ export const site = {
     paragraphs: ['Hi! My name is James and I\'m a CS undergrad at UT interested in AI/ML and programming languages. In my free time, I enjoy playing the violin and conducting. I also like traveling and taking many pictures along the way (although my photography skills are questionable). If you have similar interests, please reach out- I would love to talk!'],
     video: {
       id: 'Bi4JdVadD9E',
-      kicker: 'Solo violin',
       title: 'Ysaÿe — Sonata for Solo Violin No. 2 (“Obsession”)',
       poster: './music-ysaye.jpg',
       posterAlt: 'Hongbo playing Ysaÿe’s Sonata for Solo Violin No. 2',

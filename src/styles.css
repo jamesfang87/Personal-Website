@@ -1384,8 +1384,9 @@ body[data-project="placard"] .site-header .container,
 /* About video */
 
 .about-video {
-  max-width: 860px;
-  margin: clamp(30px, 4vw, 44px) auto 0;
+  width: 100%;
+  max-width: none;
+  margin: clamp(30px, 4vw, 44px) 0 0;
   padding: 10px;
   border-radius: 28px;
   background: linear-gradient(145deg, #f5f7fc 0%, #eef1f8 100%);

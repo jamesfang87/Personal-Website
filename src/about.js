@@ -33,7 +33,6 @@ function renderVideo(video) {
           <img src="${esc(video.poster)}" width="1280" height="720" alt="${esc(video.posterAlt || '')}" loading="lazy" decoding="async" />
           <span class="about-video-scrim" aria-hidden="true"></span>
           <span class="about-video-meta">
-            ${video.kicker ? `<span class="about-video-kicker">${esc(video.kicker)}</span>` : ''}
             <span class="about-video-title">${esc(video.title)}</span>
           </span>
           <span class="about-video-play" aria-hidden="true">
