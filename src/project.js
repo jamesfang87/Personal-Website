@@ -209,15 +209,50 @@ function renderReadme(project) {
 }
 
 function renderResults(project) {
-  if (!project.results?.image) return '';
+  const results = project.results;
+  if (!results) return '';
+
+  let body = '';
+  if (results.blocks?.length) {
+    body = `<div class="paper-results-body">${results.blocks
+      .map((block) => {
+        if (block.type === 'h3') return `<h3>${renderInlineLinks(block.text)}</h3>`;
+        if (block.type === 'figure') {
+          return `
+            <figure class="paper-result">
+              <img src="${esc(block.src)}" alt="${esc(block.alt || '')}" loading="lazy" decoding="async" />
+              ${block.caption ? `<figcaption>${renderInlineLinks(block.caption)}</figcaption>` : ''}
+            </figure>`;
+        }
+        if (block.type === 'table') {
+          const head = (block.head || []).map((cell) => `<th>${renderInlineLinks(cell)}</th>`).join('');
+          const rows = (block.rows || [])
+            .map((row) => `<tr>${row.map((cell) => `<td>${renderInlineLinks(cell)}</td>`).join('')}</tr>`)
+            .join('');
+          return `
+            <figure class="paper-table">
+              ${block.caption ? `<figcaption>${renderInlineLinks(block.caption)}</figcaption>` : ''}
+              <div class="paper-results-table"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>
+            </figure>`;
+        }
+        return `<p>${renderInlineLinks(block.text || '')}</p>`;
+      })
+      .join('')}</div>`;
+  } else if (results.image) {
+    body = `
+      <figure class="paper-result">
+        <img src="${esc(results.image)}" alt="${esc(results.imageAlt || '')}" decoding="async" />
+        ${results.caption ? `<figcaption>${renderInlineLinks(results.caption)}</figcaption>` : ''}
+      </figure>`;
+  } else {
+    return '';
+  }
+
   return `
     <section class="paper-results" id="results" aria-labelledby="results-title">
       <div class="container">
         <h2 class="paper-section-title" id="results-title">Results</h2>
-        <figure class="paper-result">
-          <img src="${esc(project.results.image)}" alt="${esc(project.results.imageAlt || '')}" decoding="async" />
-          ${project.results.caption ? `<figcaption>${renderInlineLinks(project.results.caption)}</figcaption>` : ''}
-        </figure>
+        ${body}
       </div>
     </section>`;
 }

@@ -1229,40 +1229,100 @@ body[data-project="placard"] .site-header .container,
 }
 
 .paper-results .container {
-  max-width: calc(var(--container) + var(--pad) * 2);
+  max-width: calc(800px + var(--pad) * 2);
 }
 
 .paper-section-title {
-  margin: 0 0 22px;
+  margin: 0 0 20px;
   padding-top: 24px;
   border-top: 1px solid var(--line);
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.2vw, 1.8rem);
   font-weight: 700;
   letter-spacing: -0.02em;
+  text-align: center;
   color: #333333;
 }
 
+.paper-results-body p {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #4b4b4b;
+}
+
+.paper-results-body h3 {
+  margin: 30px 0 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #222222;
+}
+
+.paper-results-body > h3:first-child {
+  margin-top: 0;
+}
+
 .paper-result {
-  margin: 0 auto;
-  max-width: 900px;
-  text-align: center;
+  margin: 0 0 28px;
+  max-width: 100%;
 }
 
 .paper-result img {
+  display: block;
   width: 100%;
-  max-width: 820px;
+  max-width: 800px;
   height: auto;
   margin: 0 auto;
-  border-radius: 8px;
 }
 
 .paper-result figcaption {
-  margin: 16px auto 0;
-  max-width: 62ch;
-  font-size: 0.95rem;
-  line-height: 1.6;
+  margin: 12px auto 0;
+  max-width: 76ch;
+  font-size: 0.92rem;
+  line-height: 1.55;
   color: #555555;
+}
+
+.paper-table {
+  margin: 0 0 26px;
+}
+
+.paper-table figcaption {
+  margin: 0 0 10px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #444444;
+}
+
+.paper-results-table {
+  overflow-x: auto;
+}
+
+.paper-results-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #4b4b4b;
+}
+
+.paper-results-table th,
+.paper-results-table td {
+  padding: 8px 10px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.paper-results-table th {
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  color: #222222;
+}
+
+.paper-results-table tbody tr:last-child td {
+  border-bottom: 1px solid var(--line);
 }
 
 /* Project acknowledgements */

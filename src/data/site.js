@@ -155,6 +155,157 @@ export const site = {
             { type: 'code', text: 'ddf = grad(grad(f));\ng = ddf(3.0);' },
           ],
         },
+        results: {
+                  "title": "Results",
+                  "blocks": [
+                            {
+                                      "type": "p",
+                                      "text": "NanoJAX uses a fast C++ core wrapped around a familiar and convenient Python API. This results in NanoJAX being able to match or exceed the performance of PyTorch for certain benchmarks. In the following tables, we trained 6 common ML models (see Tab. 1) using the SGD optimizer and measured the median training/inference time."
+                            },
+                            {
+                                      "type": "h3",
+                                      "text": "Model Setup"
+                            },
+                            {
+                                      "type": "table",
+                                      "caption": "Table 1: Model setup and hyperparameters.",
+                                      "head": [
+                                                "Model",
+                                                "Params",
+                                                "LR",
+                                                "Batch"
+                                      ],
+                                      "rows": [
+                                                [
+                                                          "MLP (784→256→128→10)",
+                                                          "235,146",
+                                                          "0.05",
+                                                          "128"
+                                                ],
+                                                [
+                                                          "CNN (2×Conv2D)",
+                                                          "32,618",
+                                                          "0.1",
+                                                          "128"
+                                                ],
+                                                [
+                                                          "MLP Autoencoder (784→128→32→128→784)",
+                                                          "209,968",
+                                                          "0.05",
+                                                          "128"
+                                                ],
+                                                [
+                                                          "LayerNorm/GELU MLP (64→128→64→10)",
+                                                          "17,610",
+                                                          "0.05",
+                                                          "128"
+                                                ],
+                                                [
+                                                          "Transformer (MHA + FFN)",
+                                                          "2,292",
+                                                          "0.02",
+                                                          "64"
+                                                ]
+                                      ]
+                            },
+                            {
+                                      "type": "h3",
+                                      "text": "Training"
+                            },
+                            {
+                                      "type": "figure",
+                                      "src": "./research/nanojax-training.png",
+                                      "alt": "Grouped bar chart of median training time per epoch for NanoJAX and PyTorch across five models",
+                                      "caption": "Figure 1: Median training time per epoch (seconds, log scale; lower is better). Ratios show NanoJAX / PyTorch."
+                            },
+                            {
+                                      "type": "h3",
+                                      "text": "Inference"
+                            },
+                            {
+                                      "type": "figure",
+                                      "src": "./research/nanojax-inference.png",
+                                      "alt": "Grouped bar chart of median inference time for NanoJAX and PyTorch across five models",
+                                      "caption": "Figure 2: Median inference time (milliseconds, log scale; lower is better). Ratios show NanoJAX / PyTorch."
+                            },
+                            {
+                                      "type": "h3",
+                                      "text": "Correctness / Metrics"
+                            },
+                            {
+                                      "type": "figure",
+                                      "src": "./research/nanojax-correctness.png",
+                                      "alt": "Grouped bar chart comparing NanoJAX and PyTorch correctness metrics across five models",
+                                      "caption": "Figure 3: Correctness metrics (log scale). MLP, CNN, LayerNorm/GELU MLP, and Transformer report accuracy (higher is better); MLP Autoencoder reports reconstruction loss (lower is better)."
+                            },
+                            {
+                                      "type": "h3",
+                                      "text": "Environment details"
+                            },
+                            {
+                                      "type": "table",
+                                      "caption": "Table 2: Benchmark environment.",
+                                      "head": [
+                                                "Item",
+                                                "Value"
+                                      ],
+                                      "rows": [
+                                                [
+                                                          "CPU",
+                                                          "Apple M2 Pro"
+                                                ],
+                                                [
+                                                          "OS / machine",
+                                                          "macOS-27.0.1-arm64-arm-64bit-Mach-O (arm64)"
+                                                ],
+                                                [
+                                                          "Python",
+                                                          "3.14.7"
+                                                ],
+                                                [
+                                                          "NanoJAX",
+                                                          "0.1.0"
+                                                ],
+                                                [
+                                                          "NanoJAX BLAS",
+                                                          "Apple Accelerate (CBLAS, ACCELERATE_NEW_LAPACK)"
+                                                ],
+                                                [
+                                                          "NumPy",
+                                                          "2.5.4"
+                                                ],
+                                                [
+                                                          "NumPy BLAS",
+                                                          "accelerate"
+                                                ],
+                                                [
+                                                          "JAX / jaxlib",
+                                                          "0.12.0.1 / 0.12.0.1"
+                                                ],
+                                                [
+                                                          "PyTorch",
+                                                          "2.15.0"
+                                                ],
+                                                [
+                                                          "nanobind",
+                                                          "3.1.0"
+                                                ],
+                                                [
+                                                          "Meson / Ninja",
+                                                          "1.10.2 / 1.13.2"
+                                                ],
+                                                [
+                                                          "Compiler",
+                                                          "Apple clang version 21.0.0 (clang-2100.3.34.2)"
+                                                ],
+                                                [
+                                                          "Threads pinned",
+                                                          "4"
+                                                ]
+                                      ]
+                            }
+                  ]
+        },
         releases: [
           {
             version: 'v0.1.0',
