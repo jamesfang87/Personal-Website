@@ -96,7 +96,7 @@ function renderResearch() {
               (item) => `
             <article class="research-item">
               <h3 class="research-name">${esc(item.title)}</h3>
-              ${item.advisor ? `<p class="research-advisor">${renderRichText(item.advisor)}</p>` : ''}
+              ${item.advisor ? `<p class="research-advisor">${renderRichText(item.advisor, '', true)}</p>` : ''}
               <p class="research-desc">${renderRichText(item.description)}</p>
             </article>`,
             )
