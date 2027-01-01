@@ -23,7 +23,7 @@ export const site = {
     firstName: 'Hongbo',
     lastName: 'Fang',
     statement:
-      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at UT Austin working with Joungbin An in the Computer Vision Group. Previously, I worked on sign language translation at the UT Arlington VLM Research Lab. My research interests include computer vision, embodied AI, and world understanding.',
+      'Hi, my name is Hongbo Fang (方鸿博), but I usually go by James. I’m a CS undergrad at UT Austin working with [Joungbin An](https://sites.google.com/view/joungbinan/) in the UT Austin Computer Vision Group. Previously, I worked on sign language translation at the [UT Arlington VLM Research Lab](https://crystal.uta.edu/~athitsos/vlm/). My research interests include computer vision, embodied AI, and world understanding.',
   },
 
   news: {
@@ -34,7 +34,7 @@ export const site = {
     items: [
       {
         date: 'Dec 2026',
-        text: 'NanoJAX CPU is completed, with release notes [here](./releases.html?project=nanojax#v0-1-0). Onward to GPU and CUDA support!',
+        text: 'NanoJAX CPU optimizations are fully completed, with release notes [here](./releases.html?project=nanojax#v0-1-0). Onward to GPU and CUDA support!',
       },
       {
         date: 'Oct 2026',
@@ -48,13 +48,13 @@ export const site = {
     items: [
       {
         title: 'UT Austin Computer Vision Group',
-        advisor: 'Advisor: Joungbin An',
+        advisor: 'Advisor: [Joungbin An](https://sites.google.com/view/joungbinan/)',
         description:
           'I am currently working on cross-view understanding for egocentric and exocentric videos.',
       },
       {
         title: 'UT Arlington VLM Research Lab',
-        advisor: 'Advisor: Prof. Vassilis Athitsos',
+        advisor: 'Advisor: [Prof. Vassilis Athitsos](https://athitsos.utasites.cloud/)',
         description:
           'At the VLM Lab, I led an undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning. You can read more about our work [here](./cool.html).'
       },
@@ -154,11 +154,12 @@ export const site = {
       {
         slug: 'cool',
         hidden: true,
+        hideAttribution: true,
         name: 'VLM Research',
-        title: 'Isolated Sign Language Recognition',
+        title: '**COOL**❄️: **CO**ntrastive M**O**tion-**L**anguage Learning for Isolated Sign Language Recognition',
         centered: true,
         description:
-          'At the UT Arlington VLM Research Lab, I led an undergraduate team working on isolated sign language recognition (ISLR) using contrastive learning, advised by Prof. Vassilis Athitsos.',
+          'We use contrastive learning to align pose features with corresponding text descriptions of their motion, while improving separation of visually similar signs with sign-identity based margins',
       },
     ],
   },

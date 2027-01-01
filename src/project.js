@@ -143,9 +143,9 @@ function renderProject(project) {
       <main id="main">
         <section class="paper-hero paper-hero--centered">
           <div class="container paper-centered">
-            <h1 class="paper-title">${esc(project.title)}</h1>
-            <p class="paper-authors">${esc(site.name)}</p>
-            <p class="paper-affiliation">The University of Texas at Austin</p>
+            <h1 class="paper-title">${renderInlineLinks(project.title)}</h1>
+            ${project.hideAttribution ? '' : `<p class="paper-authors">${esc(site.name)}</p>
+            <p class="paper-affiliation">The University of Texas at Austin</p>`}
             ${renderActions(project)}
             ${renderVisual(project)}
             <p class="paper-lead">${highlightName(project.description, project.name)}</p>
@@ -163,12 +163,12 @@ function renderProject(project) {
     <main id="main">
       <section class="paper-hero paper-hero--split">
         <div class="container">
-          <h1 class="paper-title">${esc(project.title)}</h1>
+          <h1 class="paper-title">${renderInlineLinks(project.title)}</h1>
           <div class="paper-grid">
             ${renderVisual(project)}
             <div class="paper-copy">
-              <p class="paper-authors">${esc(site.name)}</p>
-              <p class="paper-affiliation">The University of Texas at Austin</p>
+              ${project.hideAttribution ? '' : `<p class="paper-authors">${esc(site.name)}</p>
+              <p class="paper-affiliation">The University of Texas at Austin</p>`}
               ${renderActions(project)}
               <p class="paper-lead">${highlightName(project.description, project.name)}</p>
             </div>

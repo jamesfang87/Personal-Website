@@ -42,7 +42,7 @@ function renderHero() {
           <h1 class="hero-name" id="hero-name">
             <span>${esc(hero.firstName)}</span> <span>${esc(hero.lastName)}</span>
           </h1>
-          <p class="hero-statement">${esc(hero.statement)}</p>
+          <p class="hero-statement">${renderRichText(hero.statement)}</p>
         </div>
       </div>
     </section>
@@ -94,7 +94,7 @@ function renderResearch() {
               (item) => `
             <article class="research-item">
               <h3 class="research-name">${esc(item.title)}</h3>
-              ${item.advisor ? `<p class="research-advisor">${esc(item.advisor)}</p>` : ''}
+              ${item.advisor ? `<p class="research-advisor">${renderRichText(item.advisor)}</p>` : ''}
               <p class="research-desc">${renderRichText(item.description)}</p>
             </article>`,
             )
