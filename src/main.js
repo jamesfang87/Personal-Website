@@ -90,6 +90,7 @@ function renderResearch() {
               (item) => `
             <article class="research-item">
               <h3 class="research-name">${esc(item.title)}</h3>
+              ${item.advisor ? `<p class="research-advisor">${esc(item.advisor)}</p>` : ''}
               <p class="research-desc">${esc(item.description)}</p>
             </article>`,
             )

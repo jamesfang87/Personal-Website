@@ -44,12 +44,15 @@ export const site = {
     items: [
       {
         title: 'UT Austin Computer Vision Group',
+        advisor: 'Advisor: Joungbin An',
         description:
-          'Advisor: Joungbin An\n I am currently working on cross-view understanding for egocentric and exocentric videos.',
+          'I am currently working on cross-view understanding for egocentric and exocentric videos.',
       },
       {
         title: 'UT Arlington VLM Research Lab',
-        description: 'Advisor: Prof. Vassilis Athitsos\nAt the VLM Lab, I led a undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning.',
+        advisor: 'Advisor: Prof. Vassilis Athitsos',
+        description:
+          'At the VLM Lab, I led a undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning.',
       },
     ],
   },
