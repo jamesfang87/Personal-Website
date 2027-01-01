@@ -59,6 +59,7 @@ function renderSwitcher(currentProject) {
   return `
     <nav class="release-switcher" aria-label="Release notes by project">
       ${site.projects.items
+        .filter((project) => project.releases?.length)
         .map((project) => {
           const active = project.slug === currentProject.slug;
           return `<a href="./releases.html?project=${esc(project.slug)}"${active ? ' class="is-current" aria-current="page"' : ''}>${esc(project.name)}</a>`;

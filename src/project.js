@@ -60,18 +60,28 @@ function renderVisual(project) {
         ${cards}
       </figure>`;
   }
-  return `
-    <figure class="paper-visual">
-      <img src="${esc(project.image)}" alt="${esc(project.imageAlt)}" decoding="async" />
-    </figure>`;
+  if (project.image) {
+    return `
+      <figure class="paper-visual">
+        <img src="${esc(project.image)}" alt="${esc(project.imageAlt)}" decoding="async" />
+      </figure>`;
+  }
+  return '';
 }
 
 function renderActions(project) {
-  return `
-    <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
-      ${icons.github}<span>Code</span>
-    </a>
-    <a class="paper-button paper-button--secondary" href="#release-notes">Release notes</a>`;
+  const buttons = [];
+  if (project.repo) {
+    buttons.push(`
+      <a class="paper-button" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">
+        ${icons.github}<span>Code</span>
+      </a>`);
+  }
+  if (project.releases?.length) {
+    buttons.push('<a class="paper-button paper-button--secondary" href="#release-notes">Release notes</a>');
+  }
+  if (!buttons.length) return '';
+  return `<div class="paper-actions">${buttons.join('')}</div>`;
 }
 
 function slugify(value) {
@@ -83,21 +93,20 @@ function slugify(value) {
 
 function renderReleaseSummary(project) {
   const releases = project.releases || [];
+  if (!releases.length) return '';
   const fullNotesHref = `./releases.html?project=${esc(project.slug)}`;
-  const rows = releases.length
-    ? releases
-        .slice(0, 3)
-        .map(
-          (release) => `
+  const rows = releases
+    .slice(0, 3)
+    .map(
+      (release) => `
           <a class="release-summary" href="${fullNotesHref}#${slugify(release.version)}">
             <span class="release-version">${esc(release.version)}</span>
             ${release.date ? `<span class="release-date">${esc(release.date)}</span>` : ''}
             <span class="release-summary-title">${esc(release.title || 'Release')}</span>
             <span class="release-summary-arrow" aria-hidden="true">→</span>
           </a>`,
-        )
-        .join('')
-    : '<p class="release-empty">No release notes yet.</p>';
+    )
+    .join('');
 
   return `
     <section class="paper-releases" id="release-notes" aria-labelledby="release-notes-title">
@@ -137,9 +146,7 @@ function renderProject(project) {
             <h1 class="paper-title">${esc(project.title)}</h1>
             <p class="paper-authors">${esc(site.name)}</p>
             <p class="paper-affiliation">The University of Texas at Austin</p>
-            <div class="paper-actions">
-              ${renderActions(project)}
-            </div>
+            ${renderActions(project)}
             ${renderVisual(project)}
             <p class="paper-lead">${highlightName(project.description, project.name)}</p>
             <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
@@ -162,9 +169,7 @@ function renderProject(project) {
             <div class="paper-copy">
               <p class="paper-authors">${esc(site.name)}</p>
               <p class="paper-affiliation">The University of Texas at Austin</p>
-              <div class="paper-actions">
-                ${renderActions(project)}
-              </div>
+              ${renderActions(project)}
               <p class="paper-lead">${highlightName(project.description, project.name)}</p>
             </div>
           </div>

@@ -33,8 +33,12 @@ export const site = {
     // dots replaced by hyphens (v0.1.0 → #v0-1-0).
     items: [
       {
+        date: 'Dec 2026',
+        text: 'NanoJAX CPU is completed, with release notes [here](./releases.html?project=nanojax#v0-1-0). Onward to GPU and CUDA support!',
+      },
+      {
         date: 'Oct 2026',
-        text: 'The first release of Phi, a modern programming language built around mutable value semantics, is here! Read the [release notes](./releases.html?project=phi#v0-1-0) for more details.',
+        text: 'The first release of Phi is here! Read the [release notes](./releases.html?project=phi#v0-1-0) for more details.',
       },
     ],
   },
@@ -52,7 +56,7 @@ export const site = {
         title: 'UT Arlington VLM Research Lab',
         advisor: 'Advisor: Prof. Vassilis Athitsos',
         description:
-          'At the VLM Lab, I led a undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning.',
+          'At the VLM Lab, I led an undergrad team to improve isolated sign language recognition (ISLR) using contrastive learning. You can read more about our work [here](./cool.html).'
       },
     ],
   },
@@ -72,7 +76,7 @@ export const site = {
         date: 'Dec 2026',
         title: 'Hello 2027!',
         summary: 'Happy new year!',
-        href: './posts/my-post.html',
+        href: './posts/post-0.html',
       },
     ],
   },
@@ -145,17 +149,16 @@ export const site = {
         description:
           'Placard is an open-source art museum trading card game. You can photograph works in the room to mint Field Capture cards, open daily Archive packs, complete themed collections, and trade with friends.',
         releases: [
-          {
-            version: 'v0.1.0',
-            date: 'Jan 2026',
-            title: 'Initial release',
-            notes: [
-              'First public release of Placard, an open-source art museum trading card game.',
-              'Photograph works in the room to mint Field Capture cards.',
-              'Open daily Archive packs, complete themed collections, and trade with friends.',
-            ],
-          },
         ],
+      },
+      {
+        slug: 'cool',
+        hidden: true,
+        name: 'VLM Research',
+        title: 'Isolated Sign Language Recognition',
+        centered: true,
+        description:
+          'At the UT Arlington VLM Research Lab, I led an undergraduate team working on isolated sign language recognition (ISLR) using contrastive learning, advised by Prof. Vassilis Athitsos.',
       },
     ],
   },

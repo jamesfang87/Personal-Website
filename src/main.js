@@ -49,11 +49,15 @@ function renderHero() {
   `;
 }
 
-function renderNewsText(text) {
-  return esc(text).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, label, href) => {
-    const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
-    return `<a class="news-link" href="${safeHref}">${label}</a>`;
-  });
+function renderRichText(text, linkClass = '') {
+  return esc(text).replace(
+    /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g,
+    (match, label, href, bold) => {
+      if (bold !== undefined) return `<strong>${bold}</strong>`;
+      const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
+      return `<a${linkClass ? ` class="${linkClass}"` : ''} href="${safeHref}">${label}</a>`;
+    },
+  );
 }
 
 function renderNews() {
@@ -68,7 +72,7 @@ function renderNews() {
               (item) => `
             <li class="news-item">
               <span class="news-date">${esc(item.date)}</span>
-              <span class="news-text">${renderNewsText(item.text)}</span>
+              <span class="news-text">${renderRichText(item.text, 'news-link')}</span>
             </li>`,
             )
             .join('')}
@@ -91,7 +95,7 @@ function renderResearch() {
             <article class="research-item">
               <h3 class="research-name">${esc(item.title)}</h3>
               ${item.advisor ? `<p class="research-advisor">${esc(item.advisor)}</p>` : ''}
-              <p class="research-desc">${esc(item.description)}</p>
+              <p class="research-desc">${renderRichText(item.description)}</p>
             </article>`,
             )
             .join('')}
@@ -126,6 +130,7 @@ function renderProjects() {
         <h2 class="section-title" id="projects-title">${esc(projects.title)}</h2>
         <div class="project-list">
           ${projects.items
+            .filter((item) => !item.hidden)
             .map(
               (item) => `
             <article class="project-item">

@@ -1072,6 +1072,45 @@ body[data-project="placard"] .site-header .container,
   margin-bottom: 0;
 }
 
+/* Blog post */
+
+.post-article {
+  padding: clamp(40px, 6vw, 72px) 0 clamp(64px, 8vw, 104px);
+}
+
+.post-container {
+  max-width: calc(var(--container) + var(--pad) * 2);
+}
+
+.post-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #333333;
+}
+
+.post-date {
+  margin: 0 0 22px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.post-body {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: #4b4b4b;
+}
+
+.post-back {
+  margin: 36px 0 0;
+  font-size: 0.93rem;
+}
+
 /* Blog */
 
 .blog-hero {

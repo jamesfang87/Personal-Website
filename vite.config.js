@@ -18,6 +18,8 @@ export default defineConfig({
         releases: new URL('./releases.html', import.meta.url).pathname,
         blog: new URL('./blog.html', import.meta.url).pathname,
         about: new URL('./about.html', import.meta.url).pathname,
+        cool: new URL('./cool.html', import.meta.url).pathname,
+        post0: new URL('./posts/post-0.html', import.meta.url).pathname,
       },
     },
   },
