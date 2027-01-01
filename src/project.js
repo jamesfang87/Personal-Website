@@ -127,8 +127,25 @@ function renderReadme(project) {
   if (!project.readme) return '';
   const blocks = (project.readme.blocks || [])
     .map((block) => {
+      if (block.type === 'h2') {
+        return `<h2 id="${slugify(block.text)}">${renderInlineLinks(block.text)}</h2>`;
+      }
+      if (block.type === 'h3') {
+        return `<h3 id="${slugify(block.text)}">${renderInlineLinks(block.text)}</h3>`;
+      }
       if (block.type === 'h') return `<h3>${renderInlineLinks(block.text)}</h3>`;
       if (block.type === 'code') return `<pre><code>${esc(block.text)}</code></pre>`;
+      if (block.type === 'ul' || block.type === 'ol') {
+        const tag = block.type;
+        return `<${tag}>${(block.items || []).map((item) => `<li>${renderInlineLinks(item)}</li>`).join('')}</${tag}>`;
+      }
+      if (block.type === 'table') {
+        const head = (block.head || []).map((cell) => `<th>${renderInlineLinks(cell)}</th>`).join('');
+        const rows = (block.rows || [])
+          .map((row) => `<tr>${row.map((cell) => `<td>${renderInlineLinks(cell)}</td>`).join('')}</tr>`)
+          .join('');
+        return `<div class="paper-readme-table"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
+      }
       return `<p>${renderInlineLinks(block.text)}</p>`;
     })
     .join('');

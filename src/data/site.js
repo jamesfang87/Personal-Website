@@ -2,6 +2,8 @@
 //  Every word and link on the site comes from here.
 // ─────────────────────────────────────────────────────────────
 
+import { phiReadme } from './phi-readme.js';
+
 export const site = {
   name: 'Hongbo Fang',
   firstName: 'Hongbo',
@@ -96,18 +98,7 @@ export const site = {
           'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety through mutable value semantics.',
         readme: {
           title: 'Overview',
-          blocks: [
-            { type: 'p', text: 'Phi is a modern programming language inspired by Hylo and Rust, guaranteeing memory safety and data-race freedom through *mutable value semantics (MVS)*.' },
-            { type: 'p', text: 'In MVS, references are treated as **second-class objects** and cannot be stored. While this may sound overly-restrictive, this restriction allows us to completely elide lifetime annotations while preserving non-lexical lifetimes. In addition, it promotes the use of Data-Oriented Design, which greatly improves cache-locality and performance.' },
-            { type: 'p', text: 'Furthermore, Phi has a variety of modern language ergonomics, such as projections and the `any` keyword, wrapped in familiar syntax which makes programming in Phi incredibly similar to programming in C++, Rust, or any other languages.' },
-            { type: 'h', text: '1. Getting Started' },
-            { type: 'p', text: 'Every Phi program begins with a `main` function:' },
-            { type: 'code', text: 'fun main() {\n    println("Hello, world!");\n}' },
-            { type: 'p', text: '`println` is a function that prints its argument, followed by a newline, to standard output.' },
-            { type: 'h', text: '3. Variables and Bindings' },
-            { type: 'p', text: 'Variables are declared immutable by default with `let`. To declare a mutable variable, add `mut` after `let`.' },
-            { type: 'code', text: 'fun main() {\n    let foo = 0;               // immutable integer\n    let mut bar = 1;           // mutable integer\n    let mut phi: f64 = 1.618;  // mutable, with an explicit type annotation\n}' },
-          ],
+          blocks: phiReadme,
         },
         releases: [
           {
