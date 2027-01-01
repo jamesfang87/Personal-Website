@@ -570,6 +570,15 @@ body[data-project="placard"] .site-header .container,
   color: #222222;
 }
 
+.paper-button--disabled {
+  background: #ffffff;
+  border-color: #e2e2e2;
+  color: #b0b0b0;
+  cursor: default;
+  pointer-events: none;
+  user-select: none;
+}
+
 .paper-button--secondary:hover {
   background: #f3f3f3;
   border-color: #8f8f8f;

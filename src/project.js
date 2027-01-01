@@ -77,6 +77,9 @@ function renderActions(project) {
         ${icons.github}<span>Code</span>
       </a>`);
   }
+  if (project.technicalReport) {
+    buttons.push(`<span class="paper-button paper-button--disabled" aria-disabled="true">${icons.doc}<span>Technical report</span></span>`);
+  }
   if (project.releases?.length) {
     buttons.push('<a class="paper-button paper-button--secondary" href="#release-notes">Release notes</a>');
   }

@@ -64,7 +64,7 @@ export const site = {
   about: {
     title: 'About me',
     // Add paragraphs here to fill in the About me page.
-    paragraphs: ['Hi! My name is James and I\'m a CS undergrad at UT interested in AI/ML and programming languages. n my free time, I enjoy playing the violin and conducting. I also like traveling and taking many pictures along the way (although my photography skills are questionable). If you have similar interests, please reach out- I would love to talk!'],
+    paragraphs: ['Hi! My name is James and I\'m a CS undergrad at UT interested in AI/ML and programming languages. In my free time, I enjoy playing the violin and conducting. I also like traveling and taking many pictures along the way (although my photography skills are questionable). If you have similar interests, please reach out- I would love to talk!'],
   },
 
   blog: {
@@ -157,6 +157,8 @@ export const site = {
         hideAttribution: true,
         name: 'VLM Research',
         title: '**COOL**❄️: **CO**ntrastive M**O**tion-**L**anguage Learning for Isolated Sign Language Recognition',
+        repo: 'https://github.com/jamesfang87/Transforming-Latents-for-SLR',
+        technicalReport: true,
         centered: true,
         description:
           'We use contrastive learning to align pose features with corresponding text descriptions of their motion, while improving separation of visually similar signs with sign-identity based margins',
