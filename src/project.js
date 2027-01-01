@@ -137,13 +137,15 @@ function renderAcknowledgements(project) {
 }
 
 function renderProject(project) {
+  const titleHtml = renderInlineLinks(project.title);
+  const titleClass = project.title.includes('**') ? 'paper-title paper-title--rich' : 'paper-title';
   if (project.centered) {
     return `
       ${renderHeader()}
       <main id="main">
         <section class="paper-hero paper-hero--centered">
           <div class="container paper-centered">
-            <h1 class="paper-title">${renderInlineLinks(project.title)}</h1>
+            <h1 class="${titleClass}">${titleHtml}</h1>
             ${project.hideAttribution ? '' : `<p class="paper-authors">${esc(site.name)}</p>
             <p class="paper-affiliation">The University of Texas at Austin</p>`}
             ${renderActions(project)}
@@ -163,7 +165,7 @@ function renderProject(project) {
     <main id="main">
       <section class="paper-hero paper-hero--split">
         <div class="container">
-          <h1 class="paper-title">${renderInlineLinks(project.title)}</h1>
+          <h1 class="${titleClass}">${titleHtml}</h1>
           <div class="paper-grid">
             ${renderVisual(project)}
             <div class="paper-copy">

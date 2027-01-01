@@ -504,6 +504,14 @@ body[data-project="placard"] .site-header .container,
   text-wrap: balance;
 }
 
+.paper-title--rich {
+  font-weight: 400;
+}
+
+.paper-title--rich strong {
+  font-weight: 700;
+}
+
 .paper-authors {
   margin: 0 0 6px;
   font-size: 1.02rem;
