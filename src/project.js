@@ -154,17 +154,12 @@ function renderAcknowledgements(project) {
 }
 
 function renderTitle(project) {
-  let raw = project.title;
-  if (!raw.includes('**') && project.name && raw.startsWith(project.name)) {
-    raw = `**${project.name}**${raw.slice(project.name.length)}`;
-  }
-  return renderInlineLinks(raw);
+  return esc(project.title.replace(/\*\*/g, ''));
 }
 
 function renderProject(project) {
-  const richTitle = project.title.includes('**') || (project.name && project.title.startsWith(project.name));
   const titleHtml = renderTitle(project);
-  const titleClass = richTitle ? 'paper-title paper-title--rich' : 'paper-title';
+  const titleClass = 'paper-title';
   if (project.centered) {
     return `
       ${renderHeader()}
