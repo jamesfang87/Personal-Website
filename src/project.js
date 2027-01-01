@@ -218,12 +218,17 @@ function renderResults(project) {
     body = `<div class="paper-results-body">${results.blocks
       .map((block) => {
         if (block.type === 'h3') return `<h3>${renderInlineLinks(block.text)}</h3>`;
-        if (block.type === 'figure') {
-          return `
+        if (block.type === 'figure' || block.type === 'row') {
+          const figures = (block.type === 'row' ? block.items || [] : [block])
+            .map(
+              (item) => `
             <figure class="paper-result">
-              <img src="${esc(block.src)}" alt="${esc(block.alt || '')}" loading="lazy" decoding="async" />
-              ${block.caption ? `<figcaption>${renderInlineLinks(block.caption)}</figcaption>` : ''}
-            </figure>`;
+              <img src="${esc(item.src)}" alt="${esc(item.alt || '')}" loading="lazy" decoding="async" />
+              ${item.caption ? `<figcaption>${renderInlineLinks(item.caption)}</figcaption>` : ''}
+            </figure>`,
+            )
+            .join('');
+          return block.type === 'row' ? `<div class="paper-figure-row">${figures}</div>` : figures;
         }
         if (block.type === 'table') {
           const head = (block.head || []).map((cell) => `<th>${renderInlineLinks(cell)}</th>`).join('');

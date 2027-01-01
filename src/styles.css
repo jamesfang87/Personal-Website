@@ -1288,6 +1288,24 @@ body[data-project="placard"] .site-header .container,
   color: #555555;
 }
 
+.paper-figure-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: start;
+  margin: 0 0 28px;
+}
+
+.paper-figure-row .paper-result {
+  margin: 0;
+}
+
+.paper-figure-row .paper-result figcaption {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
 .paper-table {
   margin: 0 0 26px;
 }
@@ -1537,6 +1555,12 @@ body[data-project="placard"] .site-header .container,
 
   .project-thumb {
     max-width: 200px;
+  }
+}
+
+@media (max-width: 640px) {
+  .paper-figure-row {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

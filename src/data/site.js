@@ -232,8 +232,7 @@ export const site = {
                                       "type": "h3",
                                       "text": "Correctness / Metrics"
                             },
-                                                                    {"type": "figure", "src": "./research/nanojax-accuracy.png", "alt": "Grouped bar chart comparing NanoJAX and PyTorch accuracy across four models", "caption": "Figure 3: Accuracy (%) on MLP, CNN, LayerNorm/GELU MLP, and Transformer (higher is better)."},
-                                        {"type": "figure", "src": "./research/nanojax-reconstruction.png", "alt": "Grouped bar chart comparing NanoJAX and PyTorch reconstruction loss for the MLP Autoencoder", "caption": "Figure 4: Reconstruction loss for the MLP Autoencoder (lower is better)."},
+                            {"type": "row", "items": [{"type": "figure", "src": "./research/nanojax-accuracy.png", "alt": "Grouped bar chart comparing NanoJAX and PyTorch accuracy across four models", "caption": "Figure 3: Accuracy (%) on MLP, CNN, LayerNorm/GELU MLP, and Transformer (higher is better)."}, {"type": "figure", "src": "./research/nanojax-reconstruction.png", "alt": "Grouped bar chart comparing NanoJAX and PyTorch reconstruction loss for the MLP Autoencoder", "caption": "Figure 4: Reconstruction loss for the MLP Autoencoder (lower is better)."}]},
                             {
                                       "type": "h3",
                                       "text": "Environment details"
