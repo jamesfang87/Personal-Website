@@ -448,7 +448,7 @@ body[data-project="placard"] .site-header .container,
 .paper-grid {
   display: grid;
   grid-template-columns: minmax(0, 520px) minmax(0, 400px);
-  justify-content: center;
+  justify-content: start;
   align-items: stretch;
   gap: 40px;
 }
