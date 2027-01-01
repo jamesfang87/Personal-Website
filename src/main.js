@@ -42,20 +42,22 @@ function renderHero() {
           <h1 class="hero-name" id="hero-name">
             <span>${esc(hero.firstName)}</span> <span>${esc(hero.lastName)}</span>
           </h1>
-          <p class="hero-statement">${renderRichText(hero.statement)}</p>
+          <p class="hero-statement">${renderRichText(hero.statement, '', true)}</p>
         </div>
       </div>
     </section>
   `;
 }
 
-function renderRichText(text, linkClass = '') {
+function renderRichText(text, linkClass = '', newTab = false) {
   return esc(text).replace(
     /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g,
     (match, label, href, bold) => {
       if (bold !== undefined) return `<strong>${bold}</strong>`;
       const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
-      return `<a${linkClass ? ` class="${linkClass}"` : ''} href="${safeHref}">${label}</a>`;
+      const classes = linkClass ? ` class="${linkClass}"` : '';
+      const blank = newTab ? ' target="_blank" rel="noopener noreferrer"' : '';
+      return `<a${classes} href="${safeHref}"${blank}>${label}</a>`;
     },
   );
 }
