@@ -354,7 +354,7 @@ export const site = {
         results: {
           image: './research/pareto_frontier.svg',
           imageAlt: 'Pareto frontier plot comparing ISLR methods on ASL Citizen',
-          caption: 'We set a new Pareto frontier for ISLR on ASL Citizen!',
+          caption: 'Fig 1: Performance v.s. Parameter plot for ASL Citizen. COOL sets a new Pareto frontier for ISLR.',
         },
       },
     ],
