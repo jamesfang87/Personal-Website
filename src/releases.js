@@ -31,6 +31,17 @@ function slugify(value) {
     .replace(/^-+|-+$/g, '');
 }
 
+function renderInlineLinks(text) {
+  return esc(text)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match, label, href) => {
+      const safeHref = /^(https?:\/\/|mailto:|\/|\.\/|#)/.test(href) ? href : '#';
+      return `<a href="${safeHref}">${label}</a>`;
+    });
+}
+
 function renderReleases(project) {
   const releases = project.releases || [];
   if (!releases.length) {
@@ -46,8 +57,18 @@ function renderReleases(project) {
           </div>
           ${release.title ? `<h3 class="release-title">${esc(release.title)}</h3>` : ''}
           ${
+            release.body?.length
+              ? `<div class="release-body">${release.body.map((text) => `<p>${renderInlineLinks(text)}</p>`).join('')}</div>`
+              : ''
+          }
+          ${
             release.notes?.length
-              ? `<ul class="release-notes">${release.notes.map((note) => `<li>${esc(note)}</li>`).join('')}</ul>`
+              ? `<ul class="release-notes">${release.notes.map((note) => `<li>${renderInlineLinks(note)}</li>`).join('')}</ul>`
+              : ''
+          }
+          ${
+            release.after?.length
+              ? `<div class="release-after">${release.after.map((text) => `<p>${renderInlineLinks(text)}</p>`).join('')}</div>`
               : ''
           }
         </article>`,

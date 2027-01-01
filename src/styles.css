@@ -824,6 +824,23 @@ body[data-project="placard"] .site-header .container,
   color: #4b4b4b;
 }
 
+.release-body p,
+.release-after p {
+  margin: 0 0 12px;
+  max-width: 74ch;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #4b4b4b;
+}
+
+.release-body {
+  margin-bottom: 4px;
+}
+
+.release-after {
+  margin-top: 16px;
+}
+
 .release-notes li::marker {
   color: #9a9a9a;
 }
