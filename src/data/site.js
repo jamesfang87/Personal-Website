@@ -160,6 +160,11 @@ export const site = {
         centered: true,
         description:
           'We use contrastive learning to align pose features with corresponding text descriptions of their motion, while improving separation of visually similar signs with sign-identity based margins',
+        results: {
+          image: './research/pareto_frontier.svg',
+          imageAlt: 'Pareto frontier plot comparing ISLR methods on ASL Citizen',
+          caption: 'We set a new Pareto frontier for ISLR on ASL Citizen!',
+        },
       },
     ],
   },

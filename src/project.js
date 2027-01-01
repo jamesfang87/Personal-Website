@@ -120,6 +120,20 @@ function renderReleaseSummary(project) {
     </section>`;
 }
 
+function renderResults(project) {
+  if (!project.results?.image) return '';
+  return `
+    <section class="paper-results" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <h2 class="paper-section-title" id="results-title">Results</h2>
+        <figure class="paper-result">
+          <img src="${esc(project.results.image)}" alt="${esc(project.results.imageAlt || '')}" decoding="async" />
+          ${project.results.caption ? `<figcaption>${renderInlineLinks(project.results.caption)}</figcaption>` : ''}
+        </figure>
+      </div>
+    </section>`;
+}
+
 function renderAcknowledgements(project) {
   if (!Array.isArray(project.acknowledgements)) return '';
   const paragraphs = project.acknowledgements.length
@@ -143,7 +157,7 @@ function renderProject(project) {
     return `
       ${renderHeader()}
       <main id="main">
-        <section class="paper-hero paper-hero--centered">
+        <section class="paper-hero paper-hero--centered${project.results ? ' paper-hero--has-results' : ''}">
           <div class="container paper-centered">
             <h1 class="${titleClass}">${titleHtml}</h1>
             ${project.hideAttribution ? '' : `<p class="paper-authors">${esc(site.name)}</p>
@@ -154,6 +168,7 @@ function renderProject(project) {
             <p class="paper-back"><a href="./index.html#projects">← Back to all projects</a></p>
           </div>
         </section>
+        ${renderResults(project)}
         ${renderAcknowledgements(project)}
         ${renderReleaseSummary(project)}
       </main>
