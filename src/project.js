@@ -280,12 +280,12 @@ function renderAcknowledgements(project) {
 }
 
 function renderTitle(project) {
-  return esc(project.title.replace(/\*\*/g, ''));
+  return renderInlineLinks(project.title);
 }
 
 function renderProject(project) {
   const titleHtml = renderTitle(project);
-  const titleClass = 'paper-title';
+  const titleClass = project.title.includes('**') ? 'paper-title paper-title--rich' : 'paper-title';
   if (project.centered) {
     return `
       ${renderHeader()}

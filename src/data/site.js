@@ -343,7 +343,7 @@ export const site = {
         slug: 'cool',
         hidden: true,
         hideAttribution: true,
-        name: 'VLM Research',
+        name: 'VLM Research Lab',
         title: '**COOL**❄️: **CO**ntrastive M**O**tion-**L**anguage Learning for Isolated Sign Language Recognition',
         repo: 'https://github.com/jamesfang87/Transforming-Latents-for-SLR',
         technicalReport: true,
