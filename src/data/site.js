@@ -149,7 +149,7 @@ export const site = {
         readme: {
           title: 'Overview',
           blocks: [
-            { type: 'h2', text: 'Introduction' },
+            { type: 'h2', text: '1. Introduction' },
             { type: 'p', text: 'The syntax of NanoJAX is very similar compared to JAX:' },
             { type: 'p', text: 'A differentiable function in NanoJAX is written as an ordinary function taking and returning a `nanojax.Tensor`. Take the cubic function f(x) = x^3 as a first example, implemented in Python as follows.' },
             { type: 'code', text: 'def f(x):\n    return x * x * x;' },
